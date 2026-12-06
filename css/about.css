@@ -106,7 +106,6 @@
     margin: 8px auto 0;      
     padding: 0;
     overflow: visible;
-    transform: translateX(clamp(-36px, -4vw, -18px));
   }
   
   .ascii-art {
@@ -209,13 +208,9 @@
     }
 
     .ascii-art{
-      font-size: clamp(6px, 1.55vw, 9px);
+      /* ~62 monospace columns: scale with the screen so it fills the width */
+      font-size: min(9px, 2.35vw);
       max-height: none;
-    }
-
-    .ascii-wrap {
-      transform: none;
-      justify-content: center;
     }
 
     .about-links{ gap: 8px; }
@@ -233,9 +228,6 @@
     .about-text{ font-size: .92rem; line-height: 1.7; }
     .about-inline-photo{
       width: clamp(130px, 55vw, 200px);
-    }
-    .ascii-art{
-      font-size: clamp(5px, 1.7vw, 7px);
     }
     .about-links a{ font-size: 0.92rem; }
   }
