@@ -437,9 +437,11 @@ a.contact-row:hover { color: var(--accent); }
   display: block;
   width: 100%;
   aspect-ratio: 4 / 3;
-  object-fit: cover;
-  object-position: left;
-  border: 1px solid var(--rule);
+  object-fit: contain;
+  object-position: center;
+  background: #fff;
+  border: 0;
+  border-radius: 3px;
 }
 @media (max-width: 560px) {
   .home-pubs .pub { grid-template-columns: 96px 1fr; gap: 16px; }

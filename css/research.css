@@ -290,8 +290,9 @@ body.research {
 /* Line drawings on the page's own background, one version per theme */
 #sketch-review .work-thumb, #sgi .work-thumb { background: none; }
 /* The plasmid figure sits to the left of the text */
-#htgaa { display: grid; grid-template-columns: 430px minmax(0, 1fr); gap: 30px; align-items: start; }
-#htgaa .work-thumb { aspect-ratio: 1600 / 969; }
+#htgaa { display: grid; grid-template-columns: 330px minmax(0, 1fr); gap: 30px; align-items: start; }
+#htgaa .work-thumb { aspect-ratio: 4 / 3; background: none; border-color: transparent; }
+#htgaa .work-thumb img { object-fit: contain; }
 #htgaa .entry-text { margin-top: 0; }
 @media (max-width: 980px) {
   #htgaa { display: block; }
