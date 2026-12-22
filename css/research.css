@@ -288,7 +288,7 @@ body.research {
 #lacy .work-thumb img { object-position: left; }   /* keep the tour panel text whole */
 #sketching-gap .work-thumb { aspect-ratio: 5 / 4; }   /* two charts, stacked */
 /* Line drawings on the page's own background, one version per theme */
-#sketch-review .work-thumb { background: none; }
+#sketch-review .work-thumb, #sgi .work-thumb { background: none; }
 .on-light, :root[data-theme="light"] .on-dark { display: none !important; }
 :root[data-theme="light"] .on-light { display: block !important; }
 .work-thumb--fig { background: #fff; }
@@ -308,3 +308,9 @@ a.work-thumb:hover { opacity: 0.88; }
 }
 @media (prefers-reduced-motion: no-preference) { html:has(.index) { scroll-behavior: smooth; } }
 @media (prefers-reduced-motion: reduce) { .work-thumb { transition: none; } }
+
+/* Community: same quiet style as Projects, no coloured edge on the images */
+.community .pub { --pub-accent: #34d399; }
+:root[data-theme="light"] .community .pub { --pub-accent: #0b7a55; }
+.community .pub-thumb { box-shadow: none; border-radius: 4px; }
+.community .pub-venue { font-family: "Karla", sans-serif; font-size: 0.9rem; color: var(--text-muted); }
