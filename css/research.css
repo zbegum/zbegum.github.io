@@ -287,6 +287,10 @@ body.research {
 .work-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 #lacy .work-thumb img { object-position: left; }   /* keep the tour panel text whole */
 #sketching-gap .work-thumb { aspect-ratio: 5 / 4; }   /* two charts, stacked */
+/* Line drawings on the page's own background, one version per theme */
+#sketch-review .work-thumb { background: none; }
+.on-light, :root[data-theme="light"] .on-dark { display: none !important; }
+:root[data-theme="light"] .on-light { display: block !important; }
 .work-thumb--fig { background: #fff; }
 .work-thumb--fig img { object-fit: contain; }
 .work-thumb--type { display: grid; place-items: center; text-align: center; font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.9rem; color: var(--text-muted); }
