@@ -10,7 +10,7 @@
     rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css?v=10" />
   <link rel="stylesheet" href="../css/research.css?v=12" />
-  <link rel="stylesheet" href="../css/detail.css?v=4" />
+  <link rel="stylesheet" href="../css/detail.css?v=5" />
   <link rel="stylesheet" href="../css/theme.css?v=18" />
   <script>(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}})()</script>
   <script src="../js/page-transitions.js?v=1"></script>
@@ -55,22 +55,7 @@
       © ZBK &nbsp;•&nbsp; Last updated December 2026
     </footer>
   </main>
-  <script>
-    // Drag anywhere on the image, or use the arrow keys, to compare the two versions
-    (function () {
-      const box = document.querySelector('.compare'), range = box.querySelector('input');
-      const show = () => box.style.setProperty('--pos', range.value + '%');
-      const move = e => {
-        const r = box.getBoundingClientRect();
-        range.value = (e.clientX - r.left) / r.width * 100;
-        show();
-      };
-      box.addEventListener('pointerdown', e => { box.setPointerCapture(e.pointerId); move(e); });
-      box.addEventListener('pointermove', e => { if (box.hasPointerCapture(e.pointerId)) move(e); });
-      range.addEventListener('input', show);
-      show();
-    })();
-  </script>
+  <script src="../js/compare.js?v=1"></script>
   <script src="../js/theme.js?v=4"></script>
 </body>
 

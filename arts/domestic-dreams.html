@@ -10,7 +10,7 @@
     rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css?v=10" />
   <link rel="stylesheet" href="../css/research.css?v=12" />
-  <link rel="stylesheet" href="../css/detail.css?v=4" />
+  <link rel="stylesheet" href="../css/detail.css?v=5" />
   <link rel="stylesheet" href="../css/theme.css?v=18" />
   <script>(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}})()</script>
   <script src="../js/page-transitions.js?v=1"></script>
@@ -30,35 +30,30 @@
     </button>
   </nav>
 
-  <main class="detail-page art-page ribbon-page">
-    <header class="detail-head">
-      <h1>Domestic Dreams</h1>
-      <p class="pub-venue">Collage × GenAI · 2025</p>
-      <p class="art-desc">The piece began as a handmade collage in 2020 and evolved through generative AI experiments.</p>
-      <p class="art-hint">Follow the ribbon →</p>
-    </header>
-    <!-- --drop nudges each image so the ribbon meets the next one's edge -->
-    <div class="ribbon" tabindex="0" role="region" aria-label="Domestic Dreams, five versions, scrolls sideways">
-      <figure style="--drop: 0.0493">
-        <img src="../assets/arts/dream/dream.jpg" width="1654" height="2172" alt="Domestic Dreams, the original handmade collage">
-        <figcaption>Handmade collage, 2020</figcaption>
-      </figure>
-      <figure style="--drop: 0.0351">
-        <img src="../assets/arts/dream/dream1.jpg" width="1654" height="2338" alt="Domestic Dreams, GenAI edit 1">
-        <figcaption>GenAI edit 1</figcaption>
-      </figure>
-      <figure style="--drop: 0.0236">
-        <img src="../assets/arts/dream/dream2.jpg" width="1654" height="2338" alt="Domestic Dreams, GenAI edit 2">
-        <figcaption>GenAI edit 2</figcaption>
-      </figure>
-      <figure style="--drop: 0.0118">
-        <img src="../assets/arts/dream/dream3.jpg" width="1654" height="2338" alt="Domestic Dreams, GenAI edit 3">
-        <figcaption>GenAI edit 3</figcaption>
-      </figure>
-      <figure style="--drop: 0.0000">
-        <img src="../assets/arts/dream/dream4.jpg" width="1654" height="2338" alt="Domestic Dreams, GenAI edit 4">
-        <figcaption>GenAI edit 4</figcaption>
-      </figure>
+  <main class="detail-page art-page">
+    <div class="duet">
+      <header class="detail-head">
+        <h1>Domestic Dreams</h1>
+        <p class="pub-venue">Collage × GenAI · 2025</p>
+        <p class="art-desc">The piece began as a handmade collage in 2020 and evolved through generative AI experiments.</p>
+        <p class="art-hint">Pick a GenAI edit, then drag across the image to compare it with the original.</p>
+        <div class="edit-picks">
+          <button type="button" data-edit aria-pressed="true" aria-label="Show GenAI edit 1"><img src="../assets/arts/dream/dream1.jpg" width="1654" height="2338" alt=""></button>
+          <button type="button" data-edit aria-pressed="false" aria-label="Show GenAI edit 2"><img src="../assets/arts/dream/dream2.jpg" width="1654" height="2338" alt=""></button>
+          <button type="button" data-edit aria-pressed="false" aria-label="Show GenAI edit 3"><img src="../assets/arts/dream/dream3.jpg" width="1654" height="2338" alt=""></button>
+          <button type="button" data-edit aria-pressed="false" aria-label="Show GenAI edit 4"><img src="../assets/arts/dream/dream4.jpg" width="1654" height="2338" alt=""></button>
+        </div>
+      </header>
+      <div class="compare" style="--ar: 0.7615">
+        <img class="compare-edit is-on" src="../assets/arts/dream/dream1.jpg" width="1654" height="2338" alt="Domestic Dreams, GenAI edit 1" draggable="false">
+        <img class="compare-edit" src="../assets/arts/dream/dream2.jpg" width="1654" height="2338" alt="Domestic Dreams, GenAI edit 2" draggable="false">
+        <img class="compare-edit" src="../assets/arts/dream/dream3.jpg" width="1654" height="2338" alt="Domestic Dreams, GenAI edit 3" draggable="false">
+        <img class="compare-edit" src="../assets/arts/dream/dream4.jpg" width="1654" height="2338" alt="Domestic Dreams, GenAI edit 4" draggable="false">
+        <img class="compare-top" src="../assets/arts/dream/dream.jpg" width="1654" height="2172" alt="Domestic Dreams, the original handmade collage" draggable="false">
+        <span class="compare-line" aria-hidden="true"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="How much of the original collage to show">
+      </div>
+      <p class="compare-key"><span>Handmade, 2020</span><span>GenAI edit</span></p>
     </div>
     <nav class="pager" aria-label="More arts">
       <a href="invaded.html">← Invaded</a>
@@ -69,6 +64,7 @@
       © ZBK &nbsp;•&nbsp; Last updated December 2026
     </footer>
   </main>
+  <script src="../js/compare.js?v=1"></script>
   <script src="../js/theme.js?v=4"></script>
 </body>
 
