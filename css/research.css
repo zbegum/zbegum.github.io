@@ -323,3 +323,15 @@ a.work-thumb:hover { opacity: 0.88; }
 :root[data-theme="light"] .community .pub { --pub-accent: #0b7a55; }
 .community .pub-thumb { box-shadow: none; border-radius: 4px; }
 .community .pub-venue { font-family: "Karla", sans-serif; font-size: 0.9rem; color: var(--text-muted); }
+
+/* Community: a painted detail closes the page */
+.community-coda { margin: 72px 0 0; }
+.community-coda img { display: block; width: 100%; height: auto; border-radius: 4px; }
+.community-coda figcaption {
+  margin-top: 12px;
+  font-size: 0.88rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+  max-width: 560px;
+}
+.community-coda figcaption a { color: inherit; text-underline-offset: 3px; }
