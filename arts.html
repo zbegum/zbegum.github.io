@@ -11,7 +11,7 @@
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=10" />
   <link rel="stylesheet" href="css/about.css?" />
-  <link rel="stylesheet" href="css/arts.css?v=2" />
+  <link rel="stylesheet" href="css/arts.css?v=7" />
   <link rel="stylesheet" href="css/theme.css?v=18" />
   <script>(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}})()</script>
   <script src="js/page-transitions.js?v=1"></script>
@@ -35,157 +35,74 @@
   <main class="arts-page">
     <h1 class="about-kicker">Selected Works</h1>
 
-    <section class="arts-grid">
-
-      <!-- PERFORMER -->
-      <article class="work big">
-        <img src="/assets/arts/performer/performer.jpg" alt="Performer" loading="lazy" />
-        <div class="overlay" aria-hidden="true">
-          <div>
-            <p class="title">Performer</p>
-            <p class="meta">Collage x GenAI · 2025</p>
+    <section class="arts-grid" style="--cols: 71.48fr 28.52fr; --wall: 0.8545">
+      <div class="wall-col wall-main">
+        <div class="wall-row" style="--ar: 1.1855">
+          <article class="work" style="--ar: 0.7718">
+            <img src="assets/arts/thumbs/performer.jpg" width="1158" height="1500" alt="">
+            <div class="overlay" aria-hidden="true"><div><p class="title">Performer</p><p class="meta">Collage x GenAI · 2025</p></div></div>
+            <a class="card-link" href="arts/performer.html" aria-label="Performer"></a>
+          </article>
+          <div class="wall-stack" style="--ar: 0.4137">
+            <article class="work" style="--ar: 1.0">
+              <img src="assets/arts/thumbs/swan.jpg" width="568" height="568" alt="">
+              <div class="overlay" aria-hidden="true"><div><p class="title">Electronic Swan</p><p class="meta">Symbol Design · 2024</p></div></div>
+              <a class="card-link" href="arts/electronic-swan.html" aria-label="Electronic Swan"></a>
+            </article>
+            <article class="work" style="--ar: 0.7055">
+              <img src="assets/arts/thumbs/dance.jpg" width="1059" height="1500" alt="">
+              <div class="overlay" aria-hidden="true"><div><p class="title">Dance</p><p class="meta">Collage x GenAI · 2025</p></div></div>
+              <a class="card-link" href="arts/dance.html" aria-label="Dance"></a>
+            </article>
           </div>
         </div>
-        <button class="card-link" data-open="lb-performer" aria-label="Performer"></button>
-      </article>
-
-      <!-- SCULPTURE -->
-      <article class="work tall">
-        <img src="/assets/arts/sculpture/invade.jpg" alt="Sculpture" loading="lazy" />
-        <div class="overlay" aria-hidden="true">
-          <div>
-            <p class="title">Invaded</p>
-            <p class="meta">Mixed Media · 2023</p>
-          </div>
+        <div class="wall-row" style="--ar: 2.1480">
+          <article class="work" style="--ar: 0.7609">
+            <img src="assets/arts/thumbs/dream.jpg" width="1142" height="1500" alt="">
+            <div class="overlay" aria-hidden="true"><div><p class="title">Domestic Dreams</p><p class="meta">Collage x GenAI · 2025</p></div></div>
+            <a class="card-link" href="arts/domestic-dreams.html" aria-label="Domestic Dreams"></a>
+          </article>
+          <article class="work" style="--ar: 1.3871">
+            <img src="assets/arts/thumbs/selfportrait.jpg" width="1500" height="1081" alt="">
+            <div class="overlay" aria-hidden="true"><div><p class="title">Self Portrait</p><p class="meta">Serigraphy x GenAI · 2024</p></div></div>
+            <a class="card-link" href="arts/self-portrait.html" aria-label="Self Portrait"></a>
+          </article>
         </div>
-        <button class="card-link" data-open="lb-sculpture" aria-label="Sculpture"></button>
-      </article>
-
-      <!-- SWAN -->
-      <article class="work">
-        <img src="/assets/arts/swan/swan.jpg" alt="Electronic Swan" loading="lazy" />
-        <div class="overlay" aria-hidden="true">
-          <div>
-            <p class="title">Electronic Swan</p>
-            <p class="meta">Symbol Design · 2024</p>
-          </div>
+        <div class="wall-row" style="--ar: 3.0478">
+          <article class="work" style="--ar: 1.3333">
+            <img src="assets/arts/thumbs/nmk-painting.jpg" width="1500" height="1125" alt="">
+            <div class="overlay" aria-hidden="true"><div><p class="title">NMK Library Courtyard</p><p class="meta">Oil on Canvas · 2023</p></div></div>
+            <a class="card-link" href="arts/nmk-library-courtyard.html" aria-label="NMK Library Courtyard"></a>
+          </article>
+          <article class="work" style="--ar: 1.0">
+            <img src="assets/arts/thumbs/hug.jpg" width="1500" height="1500" alt="">
+            <div class="overlay" aria-hidden="true"><div><p class="title">Hug</p><p class="meta">Ceramics · 2025</p></div></div>
+            <a class="card-link" href="arts/hug.html" aria-label="Hug"></a>
+          </article>
+          <article class="work" style="--ar: 0.7145">
+            <img src="assets/arts/thumbs/iexist.jpg" width="1072" height="1500" alt="">
+            <div class="overlay" aria-hidden="true"><div><p class="title">I Exist</p><p class="meta">Serigraphy · 2024</p></div></div>
+            <a class="card-link" href="arts/i-exist.html" aria-label="I Exist"></a>
+          </article>
         </div>
-        <button class="card-link" data-open="lb-swan" aria-label="Electronic Swan"></button>
-      </article>
-
-      <!-- DANCE -->
-      <article class="work">
-        <img src="/assets/arts/pom/dance_experiment.jpg" alt="Dance" loading="lazy" />
-        <div class="overlay" aria-hidden="true">
-          <div>
-            <p class="title">Dance</p>
-            <p class="meta">Collage x GenAI · 2025</p>
-          </div>
-        </div>
-        <button class="card-link" data-open="lb-dance" aria-label="Dance"></button>
-      </article>
-
-
-      <!-- DREAM -->
-      <article class="work wide">
-        <img src="/assets/arts/dream/dream.jpg" alt="Domestic Dreams" loading="lazy" />
-        <div class="overlay" aria-hidden="true">
-          <div>
-            <p class="title">Domestic Dreams</p>
-            <p class="meta">Collage x GenAI · 2025</p>
-          </div>
-        </div>
-        <button class="card-link" data-open="lb-dream" aria-label="Domestic Dreams"></button>
-      </article>
-
-
-
-      <!-- SELF PORTRAIT -->
-      <article class="work big">
-        <img src="/assets/arts/selfportrait/selfportrait.jpg" alt="Self Portrait" loading="lazy" />
-        <div class="overlay" aria-hidden="true">
-          <div>
-            <p class="title">Self Portrait</p>
-            <p class="meta">Serigraphy x GenAI · 2024</p>
-          </div>
-        </div>
-        <button class="card-link" data-open="lb-selfportrait" aria-label="Self Portrait"></button>
-      </article>
-
-
-      <!-- MUSE ORSAY -->
-      <article class="work">
-        <img src="/assets/arts/orsay/musedorsay.jpg" alt="Muse d'Orsay" loading="lazy" />
-        <div class="overlay" aria-hidden="true">
-          <div>
-            <p class="title">Muse d'Orsay</p>
-            <p class="meta">Serigraphy · 2024</p>
-          </div>
-        </div>
-        <button class="card-link" data-open="lb-musedorsay" aria-label="Muse d'Orsay"></button>
-      </article>
-
-      <!-- I EXIST -->
-      <article class="work">
-        <img src="/assets/arts/iexist/iexist.jpg" alt="I exist" loading="lazy" />
-        <div class="overlay" aria-hidden="true">
-          <div>
-            <p class="title">I Exist</p>
-            <p class="meta">Serigraphy · 2024</p>
-          </div>
-        </div>
-        <button class="card-link" data-open="lb-iexist" aria-label="I exist"></button>
-      </article>
-
-      <!-- HUG -->
-      <article class="work">
-        <img src="/assets/arts/hug/hug.jpg" alt="Hug" loading="lazy" />
-        <div class="overlay" aria-hidden="true">
-          <div>
-            <p class="title">Hug</p>
-            <p class="meta">Ceramics · 2025</p>
-          </div>
-        </div>
-        <button class="card-link" data-open="lb-hug" aria-label="Hug"></button>
-      </article>
-
-      <!-- VASE -->
-      <article class="work">
-        <img src="/assets/arts/vase/1.jpg" alt="Vase" loading="lazy" />
-        <div class="overlay" aria-hidden="true">
-          <div>
-            <p class="title">Selected Ceramics</p>
-            <p class="meta">Ceramics · 2025</p>
-          </div>
-        </div>
-        <button class="card-link" data-open="lb-vase" aria-label="Vase"></button>
-      </article>
-
-
-      <!-- STAMPS -->
-      <article class="work">
-        <img src="/assets/arts/stamps.jpg" alt="Stamps" loading="lazy" />
-        <div class="overlay" aria-hidden="true">
-          <div>
-            <p class="title">Dad's Stamps</p>
-            <p class="meta">Arrangement · 2024</p>
-          </div>
-        </div>
-        <button class="card-link" data-open="lb-stamps" aria-label="Stamps"></button>
-      </article>
-
-      <!-- NMK PAINTING -->
-      <article class="work">
-        <img src="/assets/arts/NMK2023.jpg" alt="NMK Library Courtyard" loading="lazy" />
-        <div class="overlay" aria-hidden="true">
-          <div>
-            <p class="title">NMK Library Courtyard</p>
-            <p class="meta">Oil Painting · 2023</p>
-          </div>
-        </div>
-        <button class="card-link" data-open="lb-nmk-painting" aria-label="NMK Library Courtyard"></button>
-      </article>
-
+      </div>
+      <div class="wall-col wall-side">
+        <article class="work" style="--ar: 0.75">
+          <img src="assets/arts/thumbs/sculpture.jpg" width="1125" height="1500" alt="">
+          <div class="overlay" aria-hidden="true"><div><p class="title">Invaded</p><p class="meta">Mixed Media · 2023</p></div></div>
+          <a class="card-link" href="arts/invaded.html" aria-label="Invaded"></a>
+        </article>
+        <article class="work" style="--ar: 0.6964">
+          <img src="assets/arts/thumbs/musedorsay.jpg" width="1045" height="1500" alt="">
+          <div class="overlay" aria-hidden="true"><div><p class="title">Musée d’Orsay</p><p class="meta">Serigraphy · 2024</p></div></div>
+          <a class="card-link" href="arts/musee-dorsay.html" aria-label="Musée d’Orsay"></a>
+        </article>
+        <article class="work" style="--ar: 0.75">
+          <img src="assets/arts/thumbs/vase.jpg" width="1125" height="1500" alt="">
+          <div class="overlay" aria-hidden="true"><div><p class="title">Selected Ceramics</p><p class="meta">Ceramics · 2025</p></div></div>
+          <a class="card-link" href="arts/selected-ceramics.html" aria-label="Selected Ceramics"></a>
+        </article>
+      </div>
     </section>
     <footer>
       © ZBK &nbsp;•&nbsp; Last updated December 2026
@@ -193,240 +110,6 @@
   </main>
 
   <!-- ===== LIGHTBOXES (same IDs referenced above) ===== -->
-
-  <!-- NMK Library Courtyard — Lightbox -->
-  <dialog id="lb-nmk-painting" class="lb" aria-labelledby="nmk-t">
-    <div class="lb-stage" data-viewport>
-      <img src="/assets/arts/NMK2023.jpg" alt="Oil painting of the NMK Library courtyard, 2023">
-    </div>
-    <aside class="lb-side">
-      <button class="lb-close" data-close aria-label="Close">✕</button>
-      <h2 id="nmk-t" class="lb-title">NMK Library Courtyard</h2>
-      <div class="lb-meta">Oil on Canvas · 2023</div>
-    </aside>
-  </dialog>
-
-  <!-- SELF PORTRAIT — Lightbox -->
-  <dialog id="lb-selfportrait" class="lb" aria-labelledby="sp-t">
-    <div class="lb-stage" data-viewport>
-      <img src="/assets/arts/selfportrait/selfportrait.jpg" alt="Self Portrait serigraphy print">
-      <button class="lb-nav lb-nav--prev" data-prev aria-label="Previous image">←</button>
-      <button class="lb-nav lb-nav--next" data-next aria-label="Next image">→</button>
-    </div>
-    <aside class="lb-side">
-      <button class="lb-close" data-close aria-label="Close">✕</button>
-      <h2 id="sp-t" class="lb-title">Self Portrait</h2>
-      <div class="lb-meta">Serigraphy · 2024</div>
-      <p class="lb-desc">Bing-generated self-portrait template, reclaimed through hand-drawn manipulation, layering, and color composition — revealing the human trace within a generative image and merging digital generation with tactile process.</p>
-      <div class="lb-thumbs" data-thumbs>
-        <button aria-label="Show image 1" data-src="/assets/arts/selfportrait/selfportrait.jpg" data-alt="Self Portrait serigraphy print" aria-current="true"><img src="/assets/arts/selfportrait/selfportrait.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 2" data-src="/assets/arts/selfportrait/layers.jpg" data-alt="Self Portrait layers"><img src="/assets/arts/selfportrait/layers.jpg" alt="" loading="lazy"></button>
-      </div>
-      <div class="lb-count" data-count>1 / 2</div>
-    </aside>
-  </dialog>
-
-  <!-- ELECTRONIC SWAN — Lightbox -->
-  <dialog id="lb-swan" class="lb" aria-labelledby="swan-t">
-    <div class="lb-stage" data-viewport>
-      <img src="/assets/arts/swan/swan.jpg" alt="Electronic Swan">
-      <button class="lb-nav lb-nav--prev" data-prev aria-label="Previous image">←</button>
-      <button class="lb-nav lb-nav--next" data-next aria-label="Next image">→</button>
-    </div>
-    <aside class="lb-side">
-      <button class="lb-close" data-close aria-label="Close">✕</button>
-      <h2 id="swan-t" class="lb-title">Electronic Swan</h2>
-      <div class="lb-meta">Symbol Design · 2025</div>
-      <p class="lb-desc">Originating from hand sketches and generative AI explorations during an ideathon, Electronic Swan evolved into a final digital composition merging mechanical and natural aesthetics.</p>
-      <div class="lb-thumbs" data-thumbs>
-        <button aria-label="Show image 1" data-src="/assets/arts/swan/swan.jpg" data-alt="Electronic Swan" aria-current="true"><img src="/assets/arts/swan/swan.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 2" data-src="/assets/arts/swan/swan2.jpg" data-alt="Swan ideathon"><img src="/assets/arts/swan/swan2.jpg" alt="" loading="lazy"></button>
-      </div>
-      <div class="lb-count" data-count>1 / 2</div>
-    </aside>
-  </dialog>
-
-
-  <!-- MUSÉE D’ORSAY — Lightbox -->
-  <dialog id="lb-musedorsay" class="lb" aria-labelledby="orsay-t">
-    <div class="lb-stage" data-viewport>
-      <img src="/assets/arts/orsay/musedorsay.jpg" alt="Musée d’Orsay serigraphy print">
-      <button class="lb-nav lb-nav--prev" data-prev aria-label="Previous image">←</button>
-      <button class="lb-nav lb-nav--next" data-next aria-label="Next image">→</button>
-    </div>
-    <aside class="lb-side">
-      <button class="lb-close" data-close aria-label="Close">✕</button>
-      <h2 id="orsay-t" class="lb-title">Musée&nbsp;d’Orsay</h2>
-      <div class="lb-meta">Serigraphy · 2024</div>
-      <div class="lb-thumbs" data-thumbs>
-        <button aria-label="Show image 1" data-src="/assets/arts/orsay/musedorsay.jpg" data-alt="Musée d’Orsay serigraphy print" aria-current="true"><img src="/assets/arts/orsay/musedorsay.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 2" data-src="/assets/arts/orsay/musedorsay2.jpg" data-alt="Muse d'Orsay reference"><img src="/assets/arts/orsay/musedorsay2.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 3" data-src="/assets/arts/orsay/musedorsay3.jpg" data-alt="Muse d'Orsay digitialized"><img src="/assets/arts/orsay/musedorsay3.jpg" alt="" loading="lazy"></button>
-      </div>
-      <div class="lb-count" data-count>1 / 3</div>
-    </aside>
-  </dialog>
-
-  <!-- I EXIST — Lightbox -->
-  <dialog id="lb-iexist" class="lb" aria-labelledby="iexist-t">
-    <div class="lb-stage" data-viewport>
-      <img src="/assets/arts/iexist/iexist.jpg" alt="I exist serigraphy print">
-    </div>
-    <aside class="lb-side">
-      <button class="lb-close" data-close aria-label="Close">✕</button>
-      <h2 id="iexist-t" class="lb-title">I&nbsp;exist</h2>
-      <div class="lb-meta">Serigraphy · 2024</div>
-    </aside>
-  </dialog>
-
-  <!-- STAMPS — Lightbox -->
-  <dialog id="lb-stamps" class="lb" aria-labelledby="stamp-t">
-    <div class="lb-stage" data-viewport>
-      <img src="/assets/arts/stamps.jpg" alt="Dad's Stamp Collection">
-    </div>
-    <aside class="lb-side">
-      <button class="lb-close" data-close aria-label="Close">✕</button>
-      <h2 id="stamp-t" class="lb-title">Dad's Stamps</h2>
-      <div class="lb-meta">Arrangement · 2024</div>
-    </aside>
-  </dialog>
-
-
-  <!-- HUG — Lightbox -->
-  <dialog id="lb-hug" class="lb" aria-labelledby="hug-t">
-    <div class="lb-stage" data-viewport>
-      <img src="/assets/arts/hug/hug.jpg" alt="Ceramic sculpture 'Hug'">
-      <button class="lb-nav lb-nav--prev" data-prev aria-label="Previous image">←</button>
-      <button class="lb-nav lb-nav--next" data-next aria-label="Next image">→</button>
-    </div>
-    <aside class="lb-side">
-      <button class="lb-close" data-close aria-label="Close">✕</button>
-      <h2 id="hug-t" class="lb-title">Hug</h2>
-      <div class="lb-meta">Ceramics · 2025</div>
-      <div class="lb-thumbs" data-thumbs>
-        <button aria-label="Show image 1" data-src="/assets/arts/hug/hug.jpg" data-alt="Ceramic sculpture 'Hug'" aria-current="true"><img src="/assets/arts/hug/hug.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 2" data-src="/assets/arts/hug/hug2.jpg" data-alt="Hug view 2"><img src="/assets/arts/hug/hug2.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 3" data-src="/assets/arts/hug/hug3.jpg" data-alt="Hug view 3"><img src="/assets/arts/hug/hug3.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 4" data-src="/assets/arts/hug/hug4.jpg" data-alt="Hug view 4"><img src="/assets/arts/hug/hug4.jpg" alt="" loading="lazy"></button>
-      </div>
-      <div class="lb-count" data-count>1 / 4</div>
-    </aside>
-  </dialog>
-
-  <!-- CERAMICS — Lightbox -->
-  <dialog id="lb-vase" class="lb" aria-labelledby="vase-t">
-    <div class="lb-stage" data-viewport>
-      <img src="/assets/arts/vase/1.jpg" alt="Ceramic works">
-      <button class="lb-nav lb-nav--prev" data-prev aria-label="Previous image">←</button>
-      <button class="lb-nav lb-nav--next" data-next aria-label="Next image">→</button>
-    </div>
-    <aside class="lb-side">
-      <button class="lb-close" data-close aria-label="Close">✕</button>
-      <h2 id="vase-t" class="lb-title">Selected Ceramics</h2>
-      <div class="lb-meta">Ceramics · 2025</div>
-      <div class="lb-thumbs" data-thumbs>
-        <button aria-label="Show image 1" data-src="/assets/arts/vase/1.jpg" data-alt="Ceramic works" aria-current="true"><img src="/assets/arts/vase/1.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 2" data-src="/assets/arts/vase/2.jpg" data-alt="Ceramics2"><img src="/assets/arts/vase/2.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 3" data-src="/assets/arts/vase/3.jpg" data-alt="Ceramics3"><img src="/assets/arts/vase/3.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 4" data-src="/assets/arts/vase/4.jpg" data-alt="Ceramics4"><img src="/assets/arts/vase/4.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 5" data-src="/assets/arts/vase/5.jpg" data-alt="Ceramics5"><img src="/assets/arts/vase/5.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 6" data-src="/assets/arts/vase/6.jpg" data-alt="Ceramics6"><img src="/assets/arts/vase/6.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 7" data-src="/assets/arts/vase/7.jpg" data-alt="Ceramics7"><img src="/assets/arts/vase/7.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 8" data-src="/assets/arts/vase/8.jpg" data-alt="Ceramics8"><img src="/assets/arts/vase/8.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 9" data-src="/assets/arts/vase/9.jpg" data-alt="Ceramics9"><img src="/assets/arts/vase/9.jpg" alt="" loading="lazy"></button>
-      </div>
-      <div class="lb-count" data-count>1 / 9</div>
-    </aside>
-  </dialog>
-
-  <!-- DANCE — Lightbox -->
-  <dialog id="lb-dance" class="lb" aria-labelledby="dance-t">
-    <div class="lb-stage" data-viewport>
-      <img src="/assets/arts/pom/dance_experiment.jpg" alt="Dance — collage x generative AI composition">
-      <button class="lb-nav lb-nav--prev" data-prev aria-label="Previous image">←</button>
-      <button class="lb-nav lb-nav--next" data-next aria-label="Next image">→</button>
-    </div>
-    <aside class="lb-side">
-      <button class="lb-close" data-close aria-label="Close">✕</button>
-      <h2 id="dance-t" class="lb-title">Dance</h2>
-      <div class="lb-meta">Collage × GenAI · 2025</div>
-      <p class="lb-desc">Originally created as a handmade collage in 2020, Dance was later reimagined through Photoshop and generative AI experimentation. Combining analog with digital, the piece explores rhythm, repetition, and the tension between control and emergence — a choreography where human composition and machine generation move in unison.</p>
-      <div class="lb-thumbs" data-thumbs>
-        <button aria-label="Show image 1" data-src="/assets/arts/pom/dance_experiment.jpg" data-alt="Dance — collage x generative AI composition" aria-current="true"><img src="/assets/arts/pom/dance_experiment.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 2" data-src="/assets/arts/pom/dance.jpg" data-alt="Dance analog version"><img src="/assets/arts/pom/dance.jpg" alt="" loading="lazy"></button>
-      </div>
-      <div class="lb-count" data-count>1 / 2</div>
-    </aside>
-  </dialog>
-
-  <!-- PERFORMER — Lightbox -->
-  <dialog id="lb-performer" class="lb" aria-labelledby="performer-t">
-    <div class="lb-stage" data-viewport>
-      <img src="/assets/arts/performer/performer.jpg" alt="Performer collage and generative AI composition">
-      <button class="lb-nav lb-nav--prev" data-prev aria-label="Previous image">←</button>
-      <button class="lb-nav lb-nav--next" data-next aria-label="Next image">→</button>
-    </div>
-    <aside class="lb-side">
-      <button class="lb-close" data-close aria-label="Close">✕</button>
-      <h2 id="performer-t" class="lb-title">Performer</h2>
-      <div class="lb-meta">Collage × GenAI · 2025</div>
-      <p class="lb-desc">First composed as a mixed-media collage with sewing thread in 2022, Performer was later re-explored through Photoshop’s generative refill. Harpist: Sirin Pancaroglu</p>
-      <div class="lb-thumbs" data-thumbs>
-        <button aria-label="Show image 1" data-src="/assets/arts/performer/performer.jpg" data-alt="Performer collage and generative AI composition" aria-current="true"><img src="/assets/arts/performer/performer.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 2" data-src="/assets/arts/performer/performer2.jpg" data-alt="Performer collage alternate view"><img src="/assets/arts/performer/performer2.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 3" data-src="/assets/arts/performer/performer3.jpg" data-alt="Performer collage original"><img src="/assets/arts/performer/performer3.jpg" alt="" loading="lazy"></button>
-      </div>
-      <div class="lb-count" data-count>1 / 3</div>
-    </aside>
-  </dialog>
-
-  <!-- Domestic Dreams — Lightbox -->
-  <dialog id="lb-dream" class="lb" aria-labelledby="dream-t">
-    <div class="lb-stage" data-viewport>
-      <img src="/assets/arts/dream/dream.jpg" alt="Domestic Dreams collage × GenAI composition">
-      <button class="lb-nav lb-nav--prev" data-prev aria-label="Previous image">←</button>
-      <button class="lb-nav lb-nav--next" data-next aria-label="Next image">→</button>
-    </div>
-    <aside class="lb-side">
-      <button class="lb-close" data-close aria-label="Close">✕</button>
-      <h2 id="dream-t" class="lb-title">Domestic Dreams</h2>
-      <div class="lb-meta">Collage × GenAI · 2025</div>
-      <p class="lb-desc">The piece began as a handmade collage in 2020 and evolved through generative AI experiments.,</p>
-      <div class="lb-thumbs" data-thumbs>
-        <button aria-label="Show image 1" data-src="/assets/arts/dream/dream.jpg" data-alt="Domestic Dreams collage × GenAI composition" aria-current="true"><img src="/assets/arts/dream/dream.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 2" data-src="/assets/arts/dream/dream1.jpg" data-alt="Domestic Dreams 5"><img src="/assets/arts/dream/dream1.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 3" data-src="/assets/arts/dream/dream2.jpg" data-alt="Domestic Dreams 2"><img src="/assets/arts/dream/dream2.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 4" data-src="/assets/arts/dream/dream3.jpg" data-alt="Domestic Dreams 3"><img src="/assets/arts/dream/dream3.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 5" data-src="/assets/arts/dream/dream4.jpg" data-alt="Domestic Dreams 4"><img src="/assets/arts/dream/dream4.jpg" alt="" loading="lazy"></button>
-      </div>
-      <div class="lb-count" data-count>1 / 5</div>
-    </aside>
-  </dialog>
-
-  <!-- INVaded — Lightbox -->
-  <dialog id="lb-sculpture" class="lb" aria-labelledby="sculpture-t">
-    <div class="lb-stage" data-viewport>
-      <img src="/assets/arts/sculpture/invade.jpg" alt="Invaded — mixed media sculpture">
-      <button class="lb-nav lb-nav--prev" data-prev aria-label="Previous image">←</button>
-      <button class="lb-nav lb-nav--next" data-next aria-label="Next image">→</button>
-    </div>
-    <aside class="lb-side">
-      <button class="lb-close" data-close aria-label="Close">✕</button>
-      <h2 id="sculpture-t" class="lb-title">Invaded</h2>
-      <div class="lb-meta">Mixed Media· 2023</div>
-      <p class="lb-desc">Invaded explores the fragile boundary between art, engineering, and technology — asking whether integration with machines leads to enhancement or alienation. The piece combines two contrasting materials: a traditional sculptural form carved from aerated concrete and discarded circuit components collected from laboratory waste. Cables and circuits spread across the surface like living ivy, bugs, and mushrooms, suggesting that technology — once external — now grows inward, becoming part of the body’s ecosystem. What emerges is a system both parasitic and symbiotic, questioning whether technological integration signifies evolution, dependency, or the rise of a new kind of nature.</p>
-      <div class="lb-thumbs" data-thumbs>
-        <button aria-label="Show image 1" data-src="/assets/arts/sculpture/invade.jpg" data-alt="Invaded — mixed media sculpture" aria-current="true"><img src="/assets/arts/sculpture/invade.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 2" data-src="/assets/arts/sculpture/side.jpg" data-alt="Invaded — detail 1"><img src="/assets/arts/sculpture/side.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 3" data-src="/assets/arts/sculpture/medium.jpg" data-alt="Invaded — detail 2"><img src="/assets/arts/sculpture/medium.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 4" data-src="/assets/arts/sculpture/us.jpg" data-alt="Invaded — detail 3"><img src="/assets/arts/sculpture/us.jpg" alt="" loading="lazy"></button>
-        <button aria-label="Show image 5" data-src="/assets/arts/sculpture/ideathon.jpg" data-alt="Invaded — detail 4"><img src="/assets/arts/sculpture/ideathon.jpg" alt="" loading="lazy"></button>
-      </div>
-      <div class="lb-count" data-count>1 / 5</div>
-    </aside>
-  </dialog>
-
-  <script src="js/gallery.js?v=2"></script>
   <script src="js/theme.js?v=4"></script>
 </body>
 
