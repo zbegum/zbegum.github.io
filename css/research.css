@@ -264,7 +264,12 @@ body.research {
 .entry-text .entry-links { margin-bottom: 4px; font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 600; font-size: 0.97rem; }
 .entry-links a { color: #34d399; text-decoration: none; }
 :root[data-theme="light"] .entry-links a { color: #0b7a55; }
-.entry-links a:hover { text-decoration: underline; text-underline-offset: 4px; }
+.entry-links a { white-space: nowrap; }
+.entry-links a::before { content: "["; margin-right: 4px; }
+.entry-links a::after { content: "]"; margin-left: 4px; }
+.entry-links a::before, .entry-links a::after { display: inline-block; transition: transform 0.15s ease; }
+.entry-links a:hover::before { transform: translateX(-2px); }
+.entry-links a:hover::after { transform: translateX(2px); }
 .entry-links span { margin: 0 5px; font-weight: 400; color: var(--text-muted); }
 .entry-text .entry-meta { margin-bottom: 12px; font-size: 0.9rem; color: var(--text-muted); }
 .more { display: inline-block; margin-top: 14px; padding: 4px 0; font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 600; font-size: 1rem; color: var(--accent-violet); text-decoration: none; }
