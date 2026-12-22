@@ -289,21 +289,11 @@ body.research {
 #sketching-gap .work-thumb { aspect-ratio: 25 / 24; background: none; }   /* the paper figure */
 /* Line drawings on the page's own background, one version per theme */
 #sketch-review .work-thumb, #sgi .work-thumb { background: none; }
-/* The plasmid is a small diagram: it sits to the left of the text */
-#htgaa { display: grid; grid-template-columns: 265px minmax(0, 1fr); gap: 28px; align-items: start; }
-#htgaa .work-thumb { aspect-ratio: 4 / 3; background: none; border-color: transparent; }
-.work-thumb--svg .plasmid { width: 100%; height: 100%; display: block; }
-.plasmid .ruler { stroke: var(--text-muted); stroke-width: 0.9; opacity: 0.65; }
-.plasmid .tk { fill: var(--text-muted); font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 7px; text-anchor: middle; dominant-baseline: middle; stroke: none; opacity: 0.85; }
-.plasmid .backbone { stroke: #6f9b5b; stroke-width: 7; stroke-linecap: round; }
-.plasmid .insert { stroke: #e2453f; stroke-width: 9; stroke-linecap: butt; }
-.plasmid .lead { stroke: var(--text-muted); stroke-width: 0.8; }
-.plasmid .lbl { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 7.5px; text-anchor: middle; fill: var(--text-muted); }
-.plasmid .lbl.ins { fill: #e2453f; }
-.plasmid .ttl { font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 600; font-size: 11px; text-anchor: middle; fill: var(--text); }
-.plasmid .sub { font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 8px; text-anchor: middle; fill: var(--text-muted); }
+/* The plasmid figure sits to the left of the text */
+#htgaa { display: grid; grid-template-columns: 430px minmax(0, 1fr); gap: 30px; align-items: start; }
+#htgaa .work-thumb { aspect-ratio: 1600 / 969; }
 #htgaa .entry-text { margin-top: 0; }
-@media (max-width: 860px) {
+@media (max-width: 980px) {
   #htgaa { display: block; }
   #htgaa .entry-text { margin-top: 20px; }
 }
