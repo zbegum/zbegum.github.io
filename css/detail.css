@@ -58,6 +58,16 @@ body.detail { --rule: rgba(255, 255, 255, 0.12); --tile-bg: #17181b; }
 .art-more { display: flex; flex-wrap: wrap; justify-content: center; gap: 24px 14px; margin-top: 64px; }
 .art-more figure { flex: var(--ar) 1 calc(var(--ar) * 330px); max-width: min(100%, calc(var(--ar) * 560px)); }
 
+.art-hero figcaption { text-align: center; }
+.art-sub {
+  margin: 64px 0 0;
+  text-align: center;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-weight: 600;
+  font-size: 1.2rem;
+}
+.art-sub + .art-more { margin-top: 22px; }
+
 .pager {
   display: grid;
   grid-template-columns: 1fr auto 1fr;
