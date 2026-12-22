@@ -154,9 +154,12 @@ function draw(t) {
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let start = performance.now();
 const now = () => (performance.now() - start) / 1000;
-const restart = () => { start = performance.now(); extra = []; for (const e of Object.values(look)) e.x = e.y = 0; };
+// data-intro="skip" (the Arts wall) starts on the finished title; the detail page plays the opening.
+const SKIP = canvas.dataset.intro === 'skip';
+const restart = () => { start = performance.now() - (SKIP ? INTRO.length * 1000 : 0); extra = []; for (const e of Object.values(look)) e.x = e.y = 0; };
 
 colors();
+if (SKIP) start = performance.now() - INTRO.length * 1000;
 new MutationObserver(colors).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
 
 const resize = () => {
