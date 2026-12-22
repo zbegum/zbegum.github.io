@@ -24,40 +24,42 @@ body.arts .about-kicker {
   color: var(--text-muted);
 }
 
-/* --- Arts Grid Layout --- */
+/* --- Collage wall ---
+   Interlocking tiles, each shaped like its artwork (--ar = width / height,
+   set in the HTML), so almost nothing is cropped. Left column: rows of
+   works; right column: a stack of tall ones. --cols and --wall are worked
+   out from the ratios so both columns end level. */
+body.arts .arts-page { max-width: 1200px; }
+
 body.arts .arts-grid {
+  --gap: 10px;
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-  grid-auto-rows: 200px;
-  gap: 10px;
-  width: 100%;
-  max-width: 1200px;
-  margin: 0 auto;
-  padding-bottom: 40px;
+  grid-template-columns: var(--cols);
+  gap: var(--gap);
+  aspect-ratio: var(--wall);
+  margin-bottom: 40px;
 }
+body.arts .wall-col,
+body.arts .wall-stack { display: flex; flex-direction: column; gap: var(--gap); min-width: 0; min-height: 0; }
+body.arts .wall-row { display: flex; gap: var(--gap); min-height: 0; }
 
-/* Base tile style */
-body.arts .work {
-  position: relative;
-  overflow: hidden;
-  background: #0b0c0e;
-  height: 100%;
-}
+/* In a column, height goes by 1/ratio; in a row, width goes by ratio */
+body.arts .wall-col > *,
+body.arts .wall-stack > * { flex: calc(1 / var(--ar)) 1 0; min-height: 0; }
+body.arts .wall-row > * { flex: var(--ar) 1 0; min-width: 0; }
 
+body.arts .work { position: relative; overflow: hidden; }
 body.arts .work img {
+  position: absolute;
+  inset: 0;
   width: 100%;
   height: 100%;
   object-fit: cover;
-  transform: scale(1.25);
   transition: transform 0.6s cubic-bezier(0.25, 0.1, 0.25, 1);
-  will-change: transform;
 }
+body.arts .work:hover img { transform: scale(1.04); }
 
-body.arts .work:hover img {
-  transform: scale(1.02);
-}
-
-/* Overlay info (shown on hover) */
+/* Title on hover or keyboard focus */
 body.arts .overlay {
   position: absolute;
   inset: 0;
@@ -65,32 +67,19 @@ body.arts .overlay {
   align-items: center;
   justify-content: center;
   text-align: center;
-  background: rgba(0, 0, 0, 0.45);
+  padding: 12px;
+  background: rgba(0, 0, 0, 0.55);
   color: var(--text);
   opacity: 0;
   pointer-events: none;
-  transition: opacity 0.35s ease 0.05s;
+  transition: opacity 0.35s ease;
 }
-
 body.arts .work:hover .overlay,
-body.arts .work:focus-within .overlay {
-  opacity: 1;
-  pointer-events: auto;
-}
+body.arts .work:focus-within .overlay { opacity: 1; }
+body.arts .overlay .title { margin: 0 0 4px; font-weight: 600; font-size: 1rem; }
+body.arts .overlay .meta { margin: 0; font-size: 0.82rem; color: var(--text-muted); }
 
-body.arts .overlay .title {
-  margin: 0 0 4px;
-  font-weight: 600;
-  font-size: 0.95rem;
-}
-
-body.arts .overlay .meta {
-  margin: 0;
-  font-size: 0.8rem;
-  color: var(--text-muted);
-}
-
-/* Clickable area */
+/* The whole tile is clickable */
 body.arts .card-link {
   position: absolute;
   inset: 0;
@@ -98,46 +87,25 @@ body.arts .card-link {
   background: transparent;
   cursor: pointer;
 }
-
 body.arts .card-link:focus-visible {
   outline: 2px solid var(--accent-violet);
   outline-offset: -2px;
 }
 
-/* --- Variable tile sizes --- */
-body.arts .work.big {
-  grid-column: span 2;
-  grid-row: span 2;
+/* Small screens: the same works as a two-column collage */
+@media (max-width: 700px) {
+  body.arts .arts-page { padding: 0 14px; }
+  body.arts .arts-grid { display: block; aspect-ratio: auto; columns: 2; column-gap: 8px; }
+  body.arts .wall-col, body.arts .wall-row, body.arts .wall-stack { display: contents; }
+  body.arts .work { break-inside: avoid; aspect-ratio: var(--ar); margin-bottom: 8px; }
 }
-
-body.arts .work.wide {
-  grid-column: span 2;
-}
-
-body.arts .work.tall {
-  grid-row: span 2;
-}
-
-/* --- Responsive collapse --- */
-@media (max-width: 800px) {
-  body.arts .arts-grid {
-    grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
-    grid-auto-rows: 180px;
-  }
-
-  body.arts .work.big,
-  body.arts .work.wide,
-  body.arts .work.tall {
-    grid-column: span 1;
-    grid-row: span 1;
-  }
+@media (prefers-reduced-motion: reduce) {
+  body.arts .work img { transition: none; }
+  body.arts .work:hover img { transform: none; }
 }
 
 /* Hide overlays whenever a lightbox is open */
-body:has(dialog.lb[open]) .overlay {
-  opacity: 0 !important;
-  pointer-events: none !important;
-}
+body:has(dialog.lb[open]) .overlay { opacity: 0 !important; }
 
 /* ===========================
    LIGHTBOX — image left, text right
