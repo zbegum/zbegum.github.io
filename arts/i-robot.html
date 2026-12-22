@@ -10,7 +10,7 @@
     rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css?v=13" />
   <link rel="stylesheet" href="../css/research.css?v=47" />
-  <link rel="stylesheet" href="../css/detail.css?v=16" />
+  <link rel="stylesheet" href="../css/detail.css?v=17" />
   <link rel="stylesheet" href="../css/theme.css?v=22" />
   <script>(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}})()</script>
   <script src="../js/page-transitions.js?v=2"></script>
@@ -31,8 +31,8 @@
   </nav>
 
   <main class="detail-page art-page">
-    <div class="embed">
-      <iframe src="https://zbegum.github.io/i-robot/" title="I, ROBOT — animated title sequence" loading="lazy" allowfullscreen></iframe>
+    <div class="ir-stage">
+      <canvas id="ir-canvas" role="img" aria-label="I, ROBOT. The title appears out of small random letters, then its slashed O blinks like an eye and both O’s follow the cursor."></canvas>
     </div>
     <header class="detail-head">
       <h1>I, ROBOT</h1>
@@ -56,6 +56,8 @@
       © ZBK &nbsp;•&nbsp; Last updated December 2026
     </footer>
   </main>
+  <script src="../assets/arts/i-robot/data.js?v=1"></script>
+  <script src="../assets/arts/i-robot/animate.js?v=1"></script>
   <script src="../js/theme.js?v=4"></script>
 </body>
 

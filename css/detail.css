@@ -319,3 +319,11 @@ body:has(.editorial) { overflow-x: clip; }
   .law-n { padding-top: 0; }
   .law-src { text-align: left; }
 }
+
+/* I, ROBOT — the piece runs in the page, on the page's own background */
+.ir-stage {
+  max-width: 620px;
+  margin: 8px auto 0;
+  aspect-ratio: 16 / 9;
+}
+.ir-stage canvas { display: block; width: 100%; height: 100%; cursor: pointer; }
