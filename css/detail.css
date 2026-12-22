@@ -249,3 +249,34 @@ body:has(.editorial) { overflow-x: clip; }
 .case .feed { margin-top: 36px; gap: 28px; }
 .case .fig-grid { gap: 20px; }
 .case { --pub-accent: var(--accent); }
+
+/* I, ROBOT — a line from the book, set like the piece */
+.art-quote {
+  margin: 56px auto 0;
+  max-width: 760px;
+  text-align: center;
+}
+.art-quote p {
+  margin: 0;
+  font-family: "Space Grotesk", system-ui, sans-serif;
+  font-weight: 500;
+  font-size: clamp(1.25rem, 2.8vw, 1.9rem);
+  line-height: 1.35;
+  letter-spacing: 0.01em;
+  text-wrap: balance;
+  color: var(--text);
+}
+.art-quote cite {
+  display: block;
+  margin-top: 20px;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-style: normal;
+  font-size: 0.74rem;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+.art-hint .bracket { color: var(--text-muted); text-decoration: none; }
+.art-hint .bracket::before { content: "[ "; opacity: 0.6; }
+.art-hint .bracket::after { content: " ]"; opacity: 0.6; }
+.art-hint .bracket:hover { color: var(--accent); }
