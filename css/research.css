@@ -288,7 +288,7 @@ body.research {
 #lacy .work-thumb img { object-position: left; }   /* keep the tour panel text whole */
 #sketching-gap .work-thumb { aspect-ratio: 5 / 4; }   /* two charts, stacked */
 /* Line drawings on the page's own background, one version per theme */
-#sketch-review .work-thumb, #sgi .work-thumb { background: none; }
+#sketch-review .work-thumb, #sgi .work-thumb, #htgaa .work-thumb { background: none; }
 .on-light, :root[data-theme="light"] .on-dark { display: none !important; }
 :root[data-theme="light"] .on-light { display: block !important; }
 .work-thumb--fig { background: #fff; }

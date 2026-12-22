@@ -88,29 +88,31 @@ html:active-view-transition-type(nav-still)::view-transition-group(nav-br-l),
 html:active-view-transition-type(nav-still)::view-transition-group(nav-br-r) { animation: none; }
 
 /* Default (no direction known): fade and lift */
-::view-transition-old(root) { animation: page-fade-out 0.22s ease-in both; }
-::view-transition-new(root) { animation: page-lift-in 0.42s cubic-bezier(0.2, 0.7, 0.2, 1) 0.05s both; }
+::view-transition-old(root) { animation: page-fade-out 0.16s ease-in both; }
+::view-transition-new(root) { animation: page-lift-in 0.34s cubic-bezier(0.2, 0.7, 0.2, 1) both; background: var(--bg); }
 
 /* Forward (About → Research → Arts): slide left; backward: slide right */
 html:active-view-transition-type(forward)::view-transition-old(root) {
-  animation: slide-out-left 0.32s cubic-bezier(0.5, 0, 0.75, 0) both;
+  animation: slide-out-left 0.2s cubic-bezier(0.5, 0, 0.75, 0) both;
 }
 html:active-view-transition-type(forward)::view-transition-new(root) {
-  animation: slide-in-right 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) 0.08s both;
+  background: var(--bg);
+  animation: slide-in-right 0.38s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
 html:active-view-transition-type(backward)::view-transition-old(root) {
-  animation: slide-out-right 0.32s cubic-bezier(0.5, 0, 0.75, 0) both;
+  animation: slide-out-right 0.2s cubic-bezier(0.5, 0, 0.75, 0) both;
 }
 html:active-view-transition-type(backward)::view-transition-new(root) {
-  animation: slide-in-left 0.5s cubic-bezier(0.2, 0.8, 0.2, 1) 0.08s both;
+  background: var(--bg);
+  animation: slide-in-left 0.38s cubic-bezier(0.2, 0.8, 0.2, 1) both;
 }
 
 @keyframes page-fade-out  { to   { opacity: 0; } }
-@keyframes page-lift-in   { from { opacity: 0; transform: translateY(12px); } }
+@keyframes page-lift-in   { from { transform: translateY(12px); } }
 @keyframes slide-out-left  { to   { opacity: 0; transform: translateX(-70px); } }
 @keyframes slide-out-right { to   { opacity: 0; transform: translateX(70px); } }
-@keyframes slide-in-right  { from { opacity: 0; transform: translateX(70px); } }
-@keyframes slide-in-left   { from { opacity: 0; transform: translateX(-70px); } }
+@keyframes slide-in-right  { from { transform: translateX(70px); } }
+@keyframes slide-in-left   { from { transform: translateX(-70px); } }
 
 @media (prefers-reduced-motion: reduce) {
   @view-transition { navigation: none; }
