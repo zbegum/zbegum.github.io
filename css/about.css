@@ -81,7 +81,7 @@
   .about-links a{
     font-family: 'Karla', sans-serif;
     font-size: 1.12rem;
-    color: var(--accent-violet);
+    color: var(--accent);
     text-decoration: none;
     font-weight: 500;
     letter-spacing: 0.4px;
@@ -130,7 +130,7 @@
     letter-spacing: 0.4px;
   }
   .ascii-credit a {
-    color: var(--accent-violet);
+    color: var(--accent);
     text-decoration: none;
   }
   .ascii-credit a:hover { opacity: 0.8; }
@@ -157,18 +157,18 @@
     text-decoration-style: wavy;
     text-decoration-thickness: 1.5px;
     text-underline-offset: 2px;
-    text-decoration-color: var(--accent-violet);
+    text-decoration-color: var(--accent);
     transition: text-decoration-color .2s ease, color .2s ease;
   }
   .wavy-key:hover {
-    color: var(--accent-violet);
-    text-decoration-color: var(--accent-violet);
+    color: var(--accent);
+    text-decoration-color: var(--accent);
   }
   
   .kw { font-weight: 600; transition: opacity .2s ease; }
   .kw:hover { opacity: .85; }
   .kw-coral { color: var(--accent-coral); }
-  .kw-violet { color: var(--accent-violet); }
+  .kw-violet { color: var(--kw-violet); }
   .kw-cyan { color: var(--accent-cyan); }
   
   @media (prefers-reduced-motion: reduce) {
@@ -387,9 +387,9 @@
   color: var(--text);
   text-decoration: none;
 }
-.contact-row svg { flex-shrink: 0; color: var(--accent-violet); }
+.contact-row svg { flex-shrink: 0; color: var(--accent); }
 a.contact-row { transition: color 0.15s ease; }
-a.contact-row:hover { color: var(--accent-violet); }
+a.contact-row:hover { color: var(--accent); }
 
 .contact-row .about-email {
   font-size: 0.82rem;
@@ -425,7 +425,7 @@ a.contact-row:hover { color: var(--accent-violet); }
 .home-pubs .pub { padding: 26px 0; }
 .home-pubs .pub-title { font-size: 1.15rem; margin-bottom: 8px; }
 .home-pubs .pub-title a { transition: color 0.15s ease; }
-.home-pubs .pub-title a:hover { color: var(--accent-violet); }
+.home-pubs .pub-title a:hover { color: var(--accent); }
 .home-pubs .pub-authors { margin-bottom: 4px; }
 .home-pubs .pub-links { margin-top: 8px; font-size: 0.9rem; }
 .home-pubs .pub-line { margin: 10px 0 0; font-size: 0.98rem; line-height: 1.65; }

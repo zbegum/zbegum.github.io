@@ -249,10 +249,10 @@ body.research {
 .index-menu a { position: relative; display: block; padding: 8px 0 8px 28px; font-size: 0.97rem; line-height: 1.35; color: var(--text-muted); text-decoration: none; transition: color 0.15s ease; }
 .index-menu a::before { content: ""; position: absolute; left: 0; top: calc(8px + 0.675em - var(--dot) / 2); width: var(--dot); height: var(--dot); box-sizing: border-box; border: 1px solid var(--text-muted); border-radius: 50%; background: var(--bg); transition: background 0.15s ease, border-color 0.15s ease; }
 .index-menu a:hover, .index-menu a[aria-current] { color: var(--text); }
-.index-menu a:hover::before { border-color: var(--accent-violet); }
-.index-menu a[aria-current]::before { background: var(--accent-violet); border-color: var(--accent-violet); }
+.index-menu a:hover::before { border-color: var(--accent); }
+.index-menu a[aria-current]::before { background: var(--accent); border-color: var(--accent); }
 .index-menu a[aria-current] span:first-child { font-weight: 600; }
-.index-menu a:focus-visible { outline: 2px solid var(--accent-violet); outline-offset: 2px; }
+.index-menu a:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
 
 .entries { display: grid; gap: 104px; min-width: 0; }
 .entry { min-width: 0; scroll-margin-top: 100px; }
@@ -276,13 +276,13 @@ body.research {
 .entry-links span { margin: 0 5px; font-weight: 400; color: var(--text-muted); }
 .entry-meta a { color: inherit; text-underline-offset: 3px; }
 .entry-text .entry-meta { max-width: none; margin-bottom: 12px; font-size: 0.9rem; color: var(--text-muted); }
-.more { display: inline-block; margin-top: 14px; padding: 4px 0; font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 600; font-size: 1rem; color: var(--accent-violet); text-decoration: none; }
+.more { display: inline-block; margin-top: 14px; padding: 4px 0; font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 600; font-size: 1rem; color: var(--accent); text-decoration: none; }
 .more::before { content: "["; margin-right: 2px; }
 .more::after { content: "]"; margin-left: 2px; }
 .more::before, .more::after { display: inline-block; color: var(--text-muted); transition: transform 0.15s ease; }
 .more:hover::before { transform: translateX(-3px); }
 .more:hover::after { transform: translateX(3px); }
-.more:focus-visible { outline: 2px solid var(--accent-violet); outline-offset: 3px; }
+.more:focus-visible { outline: 2px solid var(--accent); outline-offset: 3px; }
 .work-thumb { display: block; aspect-ratio: 16 / 10; overflow: hidden; border: 1px solid var(--rule); border-radius: 4px; background: var(--tile-bg); transition: opacity 0.2s ease; }
 .work-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 #lacy .work-thumb img { object-position: left; }   /* keep the tour panel text whole */

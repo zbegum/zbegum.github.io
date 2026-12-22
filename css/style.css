@@ -2,7 +2,8 @@
   --bg: #0f1012;
   --text: #f4f4f6;
   --text-muted: #9a9ca4;
-  --accent-violet: #b38cff;
+  --accent: #ff5c57;
+  --kw-violet: #b38cff;
   --accent-coral: #ff6f61;
   --accent-ascii-yellow: #ffe45c;
 
@@ -73,11 +74,11 @@ body {
   }
   
   .navbar a:hover {
-    color: var(--accent-violet);
+    color: var(--accent);
   }
 
   .navbar a.active {
-    color: var(--accent-violet);
+    color: var(--accent);
     font-size: 1.05rem;
   }
   
@@ -182,7 +183,7 @@ body {
 }
 
 .highlight {
-  background: linear-gradient(90deg, var(--accent-coral), var(--accent-violet));
+  background: linear-gradient(90deg, var(--accent-coral), var(--accent));
   background-clip: text;
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
