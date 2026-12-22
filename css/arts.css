@@ -89,11 +89,13 @@ body.arts .card-link:focus-visible {
   outline-offset: -2px;
 }
 
-/* Small screens: the side column becomes a row on top of the others */
+/* Small screens: the side column becomes a row under the first one */
 @media (max-width: 700px) {
   body.arts .arts-page { padding: 0 14px; }
   body.arts .arts-grid { --gap: 6px; display: flex; flex-direction: column; aspect-ratio: auto; }
   body.arts .wall-row { flex: none; aspect-ratio: var(--ar); }
+  body.arts .wall-main { display: contents; }
+  body.arts .wall-main > :first-child { order: -2; }
   body.arts .wall-side { order: -1; flex-direction: row; }
   body.arts .wall-side > .work { flex: var(--ar) 1 0; aspect-ratio: var(--ar); }
 }
