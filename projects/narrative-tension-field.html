@@ -9,8 +9,8 @@
     href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Space+Grotesk:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&family=Karla:wght@400;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css?v=10" />
-  <link rel="stylesheet" href="../css/research.css?v=13" />
-  <link rel="stylesheet" href="../css/detail.css?v=6" />
+  <link rel="stylesheet" href="../css/research.css?v=14" />
+  <link rel="stylesheet" href="../css/detail.css?v=10" />
   <link rel="stylesheet" href="../css/theme.css?v=18" />
   <script>(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}})()</script>
   <script src="../js/page-transitions.js?v=1"></script>
@@ -30,24 +30,26 @@
     </button>
   </nav>
 
-  <main class="detail-page pub--emerald">
-    <header class="detail-head">
-      <p class="proj-kind">Geometry + language</p>
-      <h1>Narrative Tension Field: Reading a Book as Geometry</h1>
-      <p class="detail-pitch">A novel as a route through its own meaning space, drawn on a surface of its emotional tone.</p>
-      <p class="pub-venue">MIT Summer Geometry Initiative, 2026 · <a href="https://sgi.mit.edu/sgi-fellows/sgi-2026-fellows/" target="_blank" rel="noopener">SGI Fellow</a></p>
-      <div class="pub-links">
-            <a href="https://github.com/zbegum/neurrative" target="_blank" rel="noopener">Code</a>
-          <a href="https://drive.google.com/drive/folders/1e7Bp79dD-s7VlD2bO09AVZsq2iGEcIuq?usp=sharing" target="_blank" rel="noopener">Figures</a>
-          <a href="https://summergeometry.org/sgi2026/following-a-story/" target="_blank" rel="noopener">Blog</a>
+  <main class="detail-page case pub--emerald">
+    <header class="case-head">
+      <div>
+        <h1>Narrative Tension Field: Reading a Book as Geometry</h1>
+        <p>A novel as a route through its own meaning space, drawn on a surface of its emotional tone.</p>
       </div>
+      <dl class="facts">
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Program</dt><dd><a href="https://sgi.mit.edu/sgi-fellows/sgi-2026-fellows/" target="_blank" rel="noopener">MIT Summer Geometry Initiative</a>, SGI Fellow</dd></div>
+        <div><dt>With</dt><dd>Loiruck Godwin Kambainei</dd></div>
+        <div><dt>Mentor</dt><dd><a href="https://congyue-deng.github.io/" target="_blank" rel="noopener">Congyue Deng</a></dd></div>
+        <div><dt>Links</dt><dd><a href="https://github.com/zbegum/neurrative" target="_blank" rel="noopener">Code ↗</a> <a href="https://drive.google.com/drive/folders/1e7Bp79dD-s7VlD2bO09AVZsq2iGEcIuq?usp=sharing" target="_blank" rel="noopener">Figures ↗</a> <a href="https://summergeometry.org/sgi2026/following-a-story/" target="_blank" rel="noopener">Blog ↗</a></dd></div>
+      </dl>
     </header>
     <article class="detail-body">
       <figure class="wide" style="--ar: 1.6000">
         <img src="../assets/projects/sgi/mood-surface.png" width="800" height="500" alt="A 3-D mood surface built from the paragraphs of Alice in Wonderland, colored by emotion.">
       </figure>
       <h2>The idea</h2>
-      <p>One of my projects at MIT SGI. This project, mentored by <a href="https://congyue-deng.github.io/" target="_blank" rel="noopener">Congyue Deng</a>, explores how the semantic structure of a story can be turned into readable geometric visualizations. The approach treats a novel as a route through its own meaning space, placed on a surface that captures its emotional tone. The goal is to show how a story’s ideas, mood and reading order change together, using geometry processing to make narrative structure easier to see.</p>
+      <p>This project explores how the semantic structure of a story can be turned into readable geometric visualizations. The approach treats a novel as a route through its own meaning space, placed on a surface that captures its emotional tone. The goal is to show how a story’s ideas, mood and reading order change together, using geometry processing to make narrative structure easier to see.</p>
       <h2>From paragraphs to a path</h2>
       <p>The running example is <em>Alice’s Adventures in Wonderland</em>: 789 paragraphs, each a 1024-dimensional embedding, projected onto a plane. Joining every paragraph in reading order gives a tangle. Averaging over windows of 40 paragraphs and fitting a spline shows the larger movement: the narrative arc.</p>
       <div class="fig-grid paper">
@@ -72,13 +74,11 @@
         <figcaption>The story’s route across it.</figcaption>
       </figure>
       </div>
-      <h2>Credits</h2>
-      <p>With Loiruck Godwin Kambainei, mentored by Congyue Deng, at the MIT Summer Geometry Initiative 2026. The <a href="https://summergeometry.org/sgi2026/following-a-story/" target="_blank" rel="noopener">blog post</a> has the full method.</p>
     </article>
     <nav class="pager" aria-label="More projects">
       <a href="sketch-review.html">← How Humans Really Sketch</a>
       <a href="../research.html">All projects</a>
-      <a href="message-in-the-codons.html">Message in the Codons →</a>
+      <a href="not-quite-a-friend.html">Not Quite a Friend →</a>
     </nav>
     <footer>
       © ZBK &nbsp;•&nbsp; Last updated December 2026

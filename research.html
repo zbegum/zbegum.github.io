@@ -15,7 +15,7 @@
   <link rel="stylesheet" href="css/style.css?v=10" />
   <link rel="stylesheet" href="css/about.css?v=1" />
   <link rel="stylesheet" href="css/projects.css?v=2" />
-  <link rel="stylesheet" href="css/research.css?v=13" />
+  <link rel="stylesheet" href="css/research.css?v=14" />
   <link rel="stylesheet" href="css/theme.css?v=18" />
   <script>(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}})()</script>
   <script src="js/page-transitions.js?v=1"></script>
@@ -39,124 +39,47 @@
 
     <h1 class="section-label">SELECTED PROJECTS</h1>
 
-    <div class="proj-grid">
-      <article class="proj pub--magenta proj--wide" id="lacy">
-        <a class="pub-thumb" href="projects/lacy.html" tabindex="-1" aria-hidden="true"><img src="assets/projects/lacy/lacy-code-tour-active.png" alt="A LACY code tour step inside VS Code: narration on the left, highlighted code on the right." loading="lazy"></a>
-        <div class="proj-body">
-          <p class="proj-kind">Human–AI tool</p>
-          <h2 class="pub-title"><a href="projects/lacy.html">LACY: Expert Mentoring as Code Tours</a></h2>
-          <p class="proj-pitch">A VS Code extension that captures expert mentoring as reusable code tours for developers new to a codebase.</p>
-          <p class="pub-venue">FSE 2026, Industry Track · with Beko</p>
-          <div class="pub-links">
-            <a href="projects/lacy.html">About</a>
-            <a href="https://dl.acm.org/doi/10.1145/3803437.3805218" target="_blank" rel="noopener">Paper</a>
-          <a href="https://github.com/zbegum/lacy" target="_blank" rel="noopener">Open source</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="proj pub--teal" id="sketch-review">
-        <a class="pub-thumb pub-thumb--fig" href="projects/sketch-review.html" tabindex="-1" aria-hidden="true"><img src="assets/projects/sketch-review/scene-sketch.jpg" alt="A quick, informal scene sketch from the authors' exploratory study, with arrows, figures, and scribbled labels." loading="lazy"></a>
-        <div class="proj-body">
-          <p class="proj-kind">Sketch research</p>
-          <h2 class="pub-title"><a href="projects/sketch-review.html">How Humans Really Sketch</a></h2>
-          <p class="proj-pitch">A critical review of 86 sketch datasets, and of what their collection conditions leave out.</p>
-          <p class="pub-venue">Computers &amp; Graphics, 2026</p>
-          <div class="pub-links">
-            <a href="projects/sketch-review.html">About</a>
-            <a href="https://www.sciencedirect.com/science/article/pii/S0097849326000749" target="_blank" rel="noopener">Paper</a>
-          <a href="https://github.com/zbegum/how-people-sketch" target="_blank" rel="noopener">Dataset</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="proj pub--emerald" id="sgi">
-        <a class="pub-thumb" href="projects/narrative-tension-field.html" tabindex="-1" aria-hidden="true"><img src="assets/projects/sgi/mood-surface.png" alt="A 3-D mood surface built from the paragraphs of Alice in Wonderland, colored by emotion, with the story's arc drawn across it." loading="lazy"></a>
-        <div class="proj-body">
-          <p class="proj-kind">Geometry + language</p>
-          <h2 class="pub-title"><a href="projects/narrative-tension-field.html">Narrative Tension Field: Reading a Book as Geometry</a></h2>
-          <p class="proj-pitch">A novel as a route through its own meaning space, drawn on a surface of its emotional tone.</p>
-          <p class="pub-venue">MIT Summer Geometry Initiative, 2026 · <a href="https://sgi.mit.edu/sgi-fellows/sgi-2026-fellows/" target="_blank" rel="noopener">SGI Fellow</a></p>
-          <div class="pub-links">
-            <a href="projects/narrative-tension-field.html">About</a>
-            <a href="https://github.com/zbegum/neurrative" target="_blank" rel="noopener">Code</a>
-          <a href="https://drive.google.com/drive/folders/1e7Bp79dD-s7VlD2bO09AVZsq2iGEcIuq?usp=sharing" target="_blank" rel="noopener">Figures</a>
-          <a href="https://summergeometry.org/sgi2026/following-a-story/" target="_blank" rel="noopener">Blog</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="proj pub--pink" id="htgaa">
-        <a class="pub-thumb pub-thumb--fig" href="projects/message-in-the-codons.html" tabindex="-1" aria-hidden="true"><img src="assets/projects/htgaa/mscarlet3-plasmid.png" alt="Sequence map and annotated plasmid map of mScarlet3 in pET-28a(+), 5962 bp, with the message-encoding insert highlighted." loading="lazy"></a>
-        <div class="proj-body">
-          <p class="proj-kind">Bio + code</p>
-          <h2 class="pub-title"><a href="projects/message-in-the-codons.html">Message in the Codons: A Working Protein, A Hidden Message</a></h2>
-          <p class="proj-pitch">A tool that hides text in DNA by choosing between synonymous codons, leaving the protein unchanged.</p>
-          <p class="pub-venue">MIT How to Grow (Almost) Anything, 2026</p>
-          <div class="pub-links">
-            <a href="projects/message-in-the-codons.html">About</a>
-            <a href="htgaa-cipher.html" target="_blank" rel="noopener">Tool</a>
-          <a href="https://pages.htgaa.org/2026a/zeynep-begum-kara/" target="_blank" rel="noopener">Coursework Profile</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="proj pub--orange" id="fatih">
-        <a class="pub-thumb" href="projects/fatih-exe.html" tabindex="-1" aria-hidden="true"><img src="assets/projects/hci/cover.jpg" alt="Cover of the FATİH.exe scrapbook: the title in thin purple and pink letters, with a pinned note and a taped photo of a school tablet." loading="lazy"></a>
-        <div class="proj-body">
-          <p class="proj-kind">HCI critique</p>
-          <h2 class="pub-title"><a href="projects/fatih-exe.html">FATİH.exe: The Tablet Dream and the Classroom That Wouldn’t Load</a></h2>
-          <p class="proj-pitch">An interactive scrapbook on technosolutionism, told through Turkey’s national school tablet program.</p>
-          <p class="pub-venue">Course project, DTES 551, Spring 2026</p>
-          <div class="pub-links">
-            <a href="projects/fatih-exe.html">About</a>
-            <a href="assets/projects/hci/index.html" target="_blank" rel="noopener">Scrapbook</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="proj pub--violet proj--wide" id="not-quite-a-friend">
-        <a class="pub-thumb" href="projects/not-quite-a-friend.html" tabindex="-1" aria-hidden="true"><img src="assets/projects/not-quite-a-friend/cover.jpg" alt="Covers of eight posts from the series, in black, neon and purple." loading="lazy"></a>
-        <div class="proj-body">
-          <p class="proj-kind">Research communication</p>
-          <h2 class="pub-title"><a href="projects/not-quite-a-friend.html">Not Quite a Friend: A Research Paper as an Instagram Series</a></h2>
-          <p class="proj-pitch">Nine illustrated posts that bring a CHI 2026 paper on AI companions to people who don’t read papers.</p>
-          <p class="pub-venue">Course project, DTES 551, Spring 2026</p>
-          <div class="pub-links">
-            <a href="projects/not-quite-a-friend.html">About</a>
-            <a href="https://www.instagram.com/notquiteafriend/" target="_blank" rel="noopener">Instagram</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="proj pub--yellow" id="dmcq">
-        <a class="pub-thumb" href="projects/directed-mcq.html" tabindex="-1" aria-hidden="true"><img src="assets/projects/dmcq/dmcq-slide9.jpg" alt="Slide: Simulating MCQA Strategy. The user asks the LLM a multiple-choice question with information about the options, and the LLM gives the &quot;correct&quot; option." loading="lazy"></a>
-        <div class="proj-body">
-          <p class="proj-kind">LLM evaluation</p>
-          <h2 class="pub-title"><a href="projects/directed-mcq.html">Directed Multiple-Choice Questions: A Case Study on Gemini</a></h2>
-          <p class="proj-pitch">How do human hints about the options change the way an LLM answers a multiple-choice question?</p>
-          <p class="pub-venue">Individual Research, Bilkent University, 2023–2024</p>
-          <div class="pub-links">
-            <a href="projects/directed-mcq.html">About</a>
-            <a href="https://docs.google.com/presentation/d/15SLUoIjxFbva_8eolX_lBtHR3-phKBGiylkDk47Jbd8/edit?usp=sharing" target="_blank" rel="noopener">Slides</a>
-          </div>
-        </div>
-      </article>
-
-      <article class="proj pub--coral" id="computer-music">
-        <a class="pub-thumb pub-thumb--type" href="projects/computer-music.html" tabindex="-1" aria-hidden="true"><span><b>♩ ♪ ♫</b>– u u | – u u | – –</span></a>
-        <div class="proj-body">
-          <p class="proj-kind">Sound + language</p>
-          <h2 class="pub-title"><a href="projects/computer-music.html">A Literary Approach to Computer Music: Translation of Words</a></h2>
-          <p class="proj-pitch">Turning text into music: letters become drums, syllables become piano chords.</p>
-          <p class="pub-venue">Hobby Project, 2022</p>
-          <div class="pub-links">
-            <a href="projects/computer-music.html">About</a>
-            <a href="https://drive.google.com/file/d/1WxrjX1tR_E_At0xExvC3LUl4PoH9Oyod/view?usp=sharing"
-            target="_blank" rel="noopener">Report</a>
-          </div>
-        </div>
-      </article>
+    <div class="work-grid">
+      <a class="work-card" id="lacy" href="projects/lacy.html">
+        <span class="work-thumb"><img src="assets/projects/lacy/lacy-code-tour-active.png" alt=""></span>
+        <span class="work-line"><h2>LACY</h2><span class="work-year">2026</span></span>
+        <p>Expert mentoring, captured as code tours for developers new to a codebase.</p>
+      </a>
+      <a class="work-card" id="sketch-review" href="projects/sketch-review.html">
+        <span class="work-thumb work-thumb--fig"><img src="assets/projects/sketch-review/scene-sketch.jpg" alt="" loading="lazy"></span>
+        <span class="work-line"><h2>How Humans Really Sketch</h2><span class="work-year">2026</span></span>
+        <p>A critical review of 86 sketch datasets, and of what their collection conditions leave out.</p>
+      </a>
+      <a class="work-card" id="sgi" href="projects/narrative-tension-field.html">
+        <span class="work-thumb"><img src="assets/projects/sgi/mood-surface.png" alt="" loading="lazy"></span>
+        <span class="work-line"><h2>Narrative Tension Field</h2><span class="work-year">2026</span></span>
+        <p>A novel as a route through its own meaning space, drawn on a surface of its emotional tone.</p>
+      </a>
+      <a class="work-card" id="not-quite-a-friend" href="projects/not-quite-a-friend.html">
+        <span class="work-thumb"><img src="assets/projects/not-quite-a-friend/cover.jpg" alt="" loading="lazy"></span>
+        <span class="work-line"><h2>Not Quite a Friend</h2><span class="work-year">2026</span></span>
+        <p>A CHI paper on AI companions, retold as nine Instagram posts.</p>
+      </a>
+      <a class="work-card" id="fatih" href="projects/fatih-exe.html">
+        <span class="work-thumb"><img src="assets/projects/hci/cover.jpg" alt="" loading="lazy"></span>
+        <span class="work-line"><h2>FATİH.exe</h2><span class="work-year">2026</span></span>
+        <p>An interactive scrapbook on technosolutionism and Turkey’s school tablets.</p>
+      </a>
+      <a class="work-card" id="htgaa" href="projects/message-in-the-codons.html">
+        <span class="work-thumb work-thumb--fig"><img src="assets/projects/htgaa/mscarlet3-plasmid.png" alt="" loading="lazy"></span>
+        <span class="work-line"><h2>Message in the Codons</h2><span class="work-year">2026</span></span>
+        <p>A tool that hides text in DNA while leaving the protein unchanged.</p>
+      </a>
+      <a class="work-card" id="dmcq" href="projects/directed-mcq.html">
+        <span class="work-thumb"><img src="assets/projects/dmcq/dmcq-slide9.jpg" alt="" loading="lazy"></span>
+        <span class="work-line"><h2>Directed Multiple-Choice Questions</h2><span class="work-year">2023–24</span></span>
+        <p>How human hints change the way an LLM answers a multiple-choice question.</p>
+      </a>
+      <a class="work-card" id="computer-music" href="projects/computer-music.html">
+        <span class="work-thumb work-thumb--type"><span><b>♩ ♪ ♫</b>– u u | – u u | – –</span></span>
+        <span class="work-line"><h2>A Literary Approach to Computer Music</h2><span class="work-year">2022</span></span>
+        <p>Turning text into music: letters become drums, syllables become piano chords.</p>
+      </a>
     </div>
 
     <footer>

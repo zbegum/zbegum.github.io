@@ -9,8 +9,8 @@
     href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Space+Grotesk:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&family=Karla:wght@400;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css?v=10" />
-  <link rel="stylesheet" href="../css/research.css?v=13" />
-  <link rel="stylesheet" href="../css/detail.css?v=6" />
+  <link rel="stylesheet" href="../css/research.css?v=14" />
+  <link rel="stylesheet" href="../css/detail.css?v=10" />
   <link rel="stylesheet" href="../css/theme.css?v=18" />
   <script>(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}})()</script>
   <script src="../js/page-transitions.js?v=1"></script>
@@ -30,32 +30,33 @@
     </button>
   </nav>
 
-  <main class="detail-page pub--magenta">
-    <header class="detail-head">
-      <p class="proj-kind">Human–AI tool</p>
-      <h1>LACY: Expert Mentoring as Code Tours</h1>
-      <p class="detail-pitch">A VS Code extension that captures expert mentoring as reusable code tours for developers new to a codebase.</p>
-      <p class="pub-venue">FSE 2026, Industry Track · with Beko</p>
-      <div class="pub-links">
-            <a href="https://dl.acm.org/doi/10.1145/3803437.3805218" target="_blank" rel="noopener">Paper</a>
-          <a href="https://github.com/zbegum/lacy" target="_blank" rel="noopener">Open source</a>
+  <main class="detail-page case pub--magenta">
+    <header class="case-head">
+      <div>
+        <h1>LACY: Expert Mentoring as Code Tours</h1>
+        <p>A VS Code extension that captures expert mentoring as reusable code tours, so developers new to a codebase can learn from it at any time.</p>
       </div>
+      <dl class="facts">
+        <div><dt>Year</dt><dd>2026</dd></div>
+        <div><dt>Venue</dt><dd>FSE 2026, Industry Track</dd></div>
+        <div><dt>With</dt><dd>Bilkent University, Beko</dd></div>
+        <div><dt>Award</dt><dd>Innovation Award, Bilkent CS Fair 2025</dd></div>
+        <div><dt>Links</dt><dd><a href="https://dl.acm.org/doi/10.1145/3803437.3805218" target="_blank" rel="noopener">Paper ↗</a> <a href="https://github.com/zbegum/lacy" target="_blank" rel="noopener">GitHub ↗</a></dd></div>
+      </dl>
     </header>
     <article class="detail-body">
       <figure class="wide" style="--ar: 1.7778">
         <img src="../assets/projects/lacy/lacy-code-tour-active.png" width="1920" height="1080" alt="A LACY code tour step inside VS Code: narration on the left, highlighted code on the right.">
         <figcaption>A tour step: the explanation on the left, the code it describes highlighted on the right.</figcaption>
       </figure>
-      <h2>The problem</h2>
-      <p>Onboarding new developers into legacy codebases is one of the most time-consuming responsibilities in software organizations, often relying on senior developers to provide one-on-one mentorship that does not scale.</p>
-      <h2>What LACY does</h2>
-      <p><strong>LACY</strong>, developed in collaboration with <a href="https://www.beko.com/" class="chip" target="_blank" rel="noopener noreferrer">Beko</a>, is a hybrid human–AI VS Code extension that captures expert mentoring as reusable code tours. The system combines AI-generated explanations with expert curation, integrating interactive walkthroughs, contextual quizzes, and narrated podcasts so that expert knowledge can be authored once and transferred across an organization asynchronously.</p>
+      <p>New developers often learn a legacy codebase from a senior colleague, one to one. It works, but it takes a lot of time and has to be repeated for every new hire.</p>
+      <p>With LACY, the expert explains the code once. The explanation becomes a guided tour inside the editor, with quizzes and a podcast version, that any newcomer can take later.</p>
       <figure class="wide paper" style="--ar: 2.7491">
         <img src="../assets/projects/lacy/lacy-teaser-comparison-web.png" width="2400" height="873" alt="Table comparing traditional one-to-one onboarding with onboarding through Lacy, from the expert and learner views." loading="lazy">
         <figcaption>One-to-one onboarding compared with onboarding through LACY.</figcaption>
       </figure>
       <h2>How a tour is made</h2>
-      <p>An expert explains the code by voice or text and points to the relevant files. An LLM turns that into a structured code tour with a quiz and a podcast version. The expert reviews it before learners take it, and learners can leave notes and send questions back.</p>
+      <p>An expert explains the code by voice or text and points to the relevant files. An LLM turns that into a structured tour. The expert reviews it before learners take it, and learners can leave notes and send questions back.</p>
       <figure class="wide paper" style="--ar: 3.0730">
         <img src="../assets/projects/lacy/lacy-pipeline-architecture-web.png" width="2400" height="781" alt="Lacy pipeline in three modules: context and prompt preparation, AI-driven code tour generation, and collaborative review and feedback." loading="lazy">
         <figcaption>The pipeline, from expert input to learner feedback.</figcaption>
@@ -64,13 +65,12 @@
         <img src="../assets/projects/lacy/lacy-assigned-tours-ui.png" width="1920" height="1080" alt="The Lacy sidebar in VS Code listing guided tours assigned to the learner." loading="lazy">
         <figcaption>Tours assigned to a learner, inside VS Code.</figcaption>
       </figure>
-      <h2>Recognition</h2>
-      <p>LACY received the Innovation Award at the Bilkent CS Fair 2025.</p>
-      <figure class="wide" style="--ar: 1.4723">
-        <img src="../assets/projects/lacy/lacy1.jpeg" width="2048" height="1391" alt="The LACY team on stage receiving the Innovation Award at CS Fair 2025." loading="lazy">
-      </figure>
       <h2>Team</h2>
       <p>Zeynep Begüm Kara, Aytekin İsmail, Ece Ateş, İzgi Nur Tamcı and Zehra İyigün, with Eray Tüzün at Bilkent University and collaborators at Beko.</p>
+      <figure class="wide" style="--ar: 1.4723">
+        <img src="../assets/projects/lacy/lacy1.jpeg" width="2048" height="1391" alt="The LACY team on stage receiving the Innovation Award at CS Fair 2025." loading="lazy">
+        <figcaption>Receiving the Innovation Award at the Bilkent CS Fair 2025.</figcaption>
+      </figure>
     </article>
     <nav class="pager" aria-label="More projects">
       <a href="computer-music.html">← Computer Music</a>

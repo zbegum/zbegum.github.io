@@ -9,8 +9,8 @@
     href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Space+Grotesk:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&family=Karla:wght@400;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css?v=10" />
-  <link rel="stylesheet" href="../css/research.css?v=13" />
-  <link rel="stylesheet" href="../css/detail.css?v=6" />
+  <link rel="stylesheet" href="../css/research.css?v=14" />
+  <link rel="stylesheet" href="../css/detail.css?v=10" />
   <link rel="stylesheet" href="../css/theme.css?v=18" />
   <script>(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}})()</script>
   <script src="../js/page-transitions.js?v=1"></script>
@@ -30,14 +30,18 @@
     </button>
   </nav>
 
-  <main class="detail-page art-page">
-    <div class="duet">
-      <header class="detail-head">
+  <main class="detail-page case art-case">
+    <header class="case-head">
+      <div>
         <h1>Dance</h1>
-        <p class="pub-venue">Collage × GenAI · 2025</p>
-        <p class="art-desc">Originally created as a handmade collage in 2020, Dance was later reimagined through Photoshop and generative AI experimentation. Combining analog with digital, the piece explores rhythm, repetition, and the tension between control and emergence — a choreography where human composition and machine generation move in unison.</p>
-        <p class="art-hint">Drag across the image to move between the two.</p>
-      </header>
+        <p>Originally created as a handmade collage in 2020, Dance was later reimagined through Photoshop and generative AI experimentation.</p>
+      </div>
+      <dl class="facts">
+        <div><dt>Medium</dt><dd>Collage × GenAI</dd></div>
+        <div><dt>Year</dt><dd>2025</dd></div>
+      </dl>
+    </header>
+    <div class="stage">
       <div class="compare" style="--ar: 0.7060">
         <img src="../assets/arts/web/pom-dance_experiment.jpg" width="1412" height="2000" alt="Dance, the GenAI version: the dancers surrounded by pomegranate seeds." draggable="false">
         <img class="compare-top" src="../assets/arts/pom/dance.jpg" width="1412" height="2000" alt="Dance, the handmade collage: a couple dancing under a piece of pomegranate." draggable="false">
@@ -46,6 +50,10 @@
       </div>
       <p class="compare-key"><span>Handmade, 2020</span><span>GenAI, 2025</span></p>
     </div>
+    <div class="stage-side">
+      <p class="art-hint">Drag across the image to move between the two.</p>
+    </div>
+    <p class="art-note">Combining analog with digital, the piece explores rhythm, repetition, and the tension between control and emergence — a choreography where human composition and machine generation move in unison.</p>
     <nav class="pager" aria-label="More arts">
       <a href="invaded.html">← Invaded</a>
       <a href="../arts.html">All arts</a>
