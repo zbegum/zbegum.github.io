@@ -135,6 +135,24 @@ body.detail { --rule: rgba(255, 255, 255, 0.12); --tile-bg: #17181b; }
 .compare input { position: absolute; inset: 0; width: 100%; height: 100%; margin: 0; opacity: 0; pointer-events: none; }
 .compare:has(input:focus-visible) { outline: 2px solid var(--accent); outline-offset: 3px; }
 .compare-key { grid-column: 2; display: flex; justify-content: space-between; margin: 10px 0 0; font-size: 0.88rem; color: var(--text-muted); }
+/* Which half is which, named on the image so dragging is never a guess */
+.compare-tag {
+  position: absolute;
+  top: 12px;
+  z-index: 2;
+  padding: 5px 9px;
+  font-family: "IBM Plex Mono", ui-monospace, monospace;
+  font-size: 0.66rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: #fff;
+  background: rgba(0, 0, 0, 0.62);
+  border-radius: 2px;
+  pointer-events: none;
+  white-space: nowrap;
+}
+.compare-tag--l { left: 12px; }
+.compare-tag--r { right: 12px; }
 
 @media (max-width: 860px) {
   .duet { display: block; }
@@ -322,10 +340,14 @@ body:has(.editorial) { overflow-x: clip; }
 
 /* I, ROBOT — the piece runs in the page, on the page's own background */
 .ir-stage {
+  position: relative;
   max-width: 620px;
   margin: 8px auto 0;
   aspect-ratio: 16 / 9;
 }
-.ir-stage canvas { display: block; width: 100%; height: 100%; cursor: pointer; }
+.ir-stage .ir-fallback { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: contain; }
+.ir-stage canvas { position: relative; z-index: 1; display: block; width: 100%; height: 100%; cursor: pointer; }
+/* light mode: the work keeps its own dark ground instead of inverting */
+:root[data-theme="light"] .ir-stage canvas { background: #17181a; border-radius: 2px; }
 
 .art-hint .bracket + .bracket { margin-left: 18px; }

@@ -11,7 +11,7 @@
     rel="stylesheet">
   <link rel="stylesheet" href="css/style.css?v=13" />
   <link rel="stylesheet" href="css/about.css?" />
-  <link rel="stylesheet" href="css/arts.css?v=10" />
+  <link rel="stylesheet" href="css/arts.css?v=11" />
   <link rel="stylesheet" href="css/theme.css?v=22" />
   <script>(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}})()</script>
   <script src="js/page-transitions.js?v=2"></script>
@@ -50,7 +50,8 @@
               <a class="card-link" href="arts/electronic-swan.html" aria-label="Electronic Swan"></a>
             </article>
             <article class="work work-ir" style="--ar: 1.3333">
-              <canvas id="ir-canvas" data-intro="skip" role="img" aria-label="I, ROBOT. The title assembles out of small random letters; its O’s follow the cursor."></canvas>
+              <img class="ir-fallback" src="assets/arts/thumbs/i-robot.jpg" width="1800" height="1350" alt="">
+              <canvas id="ir-canvas" data-intro="skip" data-bg="#17181a" role="img" aria-label="I, ROBOT. The title assembles out of small random letters; its O’s follow the cursor."></canvas>
               <div class="overlay" aria-hidden="true"><div><p class="title">I, ROBOT</p><p class="meta">Typographic Artwork · 2025</p></div></div>
               <a class="card-link" href="arts/i-robot.html" aria-label="I, ROBOT"></a>
             </article>
@@ -111,7 +112,7 @@
 
   <!-- ===== LIGHTBOXES (same IDs referenced above) ===== -->
   <script src="assets/arts/i-robot/data.js?v=1"></script>
-  <script src="assets/arts/i-robot/animate.js?v=5"></script>
+  <script src="assets/arts/i-robot/animate.js?v=7"></script>
   <script src="js/theme.js?v=4"></script>
 </body>
 

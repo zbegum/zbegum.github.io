@@ -10,7 +10,7 @@
     rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css?v=13" />
   <link rel="stylesheet" href="../css/research.css?v=48" />
-  <link rel="stylesheet" href="../css/detail.css?v=19" />
+  <link rel="stylesheet" href="../css/detail.css?v=22" />
   <link rel="stylesheet" href="../css/theme.css?v=22" />
   <script>(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}})()</script>
   <script src="../js/page-transitions.js?v=2"></script>
@@ -36,7 +36,7 @@
         <h1>Domestic Dreams</h1>
         <p class="pub-venue">Collage × GenAI · 2025</p>
         <p class="art-desc">The piece began as a handmade collage in 2020 and evolved through generative AI experiments.</p>
-        <p class="art-hint">Pick a GenAI edit, then drag across the image to compare it with the original.</p>
+        <p class="art-hint">Pick a GenAI edit, then drag the bar: the handmade collage is on the left, the edit on the right.</p>
         <div class="edit-picks">
           <button type="button" data-edit aria-pressed="true" aria-label="Show GenAI edit 1"><img src="../assets/arts/dream/dream1.jpg" width="1654" height="2338" alt=""></button>
           <button type="button" data-edit aria-pressed="false" aria-label="Show GenAI edit 2"><img src="../assets/arts/dream/dream2.jpg" width="1654" height="2338" alt=""></button>
@@ -50,10 +50,11 @@
         <img class="compare-edit" src="../assets/arts/dream/dream3.jpg" width="1654" height="2338" alt="Domestic Dreams, GenAI edit 3" draggable="false">
         <img class="compare-edit" src="../assets/arts/dream/dream4.jpg" width="1654" height="2338" alt="Domestic Dreams, GenAI edit 4" draggable="false">
         <img class="compare-top" src="../assets/arts/dream/dream.jpg" width="1654" height="2172" alt="Domestic Dreams, the original handmade collage" draggable="false">
+        <span class="compare-tag compare-tag--l">Handmade, 2020</span>
+        <span class="compare-tag compare-tag--r">GenAI edit</span>
         <span class="compare-line" aria-hidden="true"></span>
         <input type="range" min="0" max="100" value="50" aria-label="How much of the original collage to show">
       </div>
-      <p class="compare-key"><span>Handmade, 2020</span><span>GenAI edit</span></p>
     </div>
     <nav class="pager" aria-label="More arts">
       <a href="dance.html" title="Dance">Previous</a>

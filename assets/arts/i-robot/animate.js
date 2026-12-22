@@ -14,20 +14,17 @@ const BLINK = { close: .13, hold: .09, open: .24, slit: 1.5 };   // slit = what 
 // Eyes follow the cursor: how far the openings may shift (points) and how lazily they get there (seconds).
 const FOLLOW = { x: 6, y: 4.5, lag: .18 };
 const SIZE = 430;             // smaller number = bigger title in the page block
-let WHITE = '#ffffff', BG = TYPE.bg;   // taken from the page, so the piece sits on its own background
-// data-follow (the artwork's own page) takes the site's colours; the Arts wall keeps the work as it is.
-const FOLLOW_THEME = canvas.hasAttribute('data-follow');
+const canvas = document.getElementById('ir-canvas'), ctx = canvas.getContext('2d');
+let WHITE = '#ffffff', BG = TYPE.bg;
+// The artwork never changes with the theme: white type on a dark ground, always.
 function colors() {
-  WHITE = FOLLOW_THEME
-    ? (getComputedStyle(document.documentElement).getPropertyValue('--text').trim() || '#ffffff')
-    : '#ffffff';
-  const own = getComputedStyle(canvas).backgroundColor;   // the panel the canvas is painted on
+  WHITE = '#ffffff';
+  const own = canvas.dataset.bg || getComputedStyle(canvas).backgroundColor;   // the panel it is painted on
   const clear = !own || own === 'transparent' || /rgba\(0, 0, 0, 0\)/.test(own);
   BG = clear ? (getComputedStyle(document.documentElement).getPropertyValue('--bg').trim() || TYPE.bg) : own;
 }
 const ORDER = ['I', 'comma', 'R', 'O1', 'B', 'O2', 'T'];
 
-const canvas = document.getElementById('ir-canvas'), ctx = canvas.getContext('2d');
 const clamp = (x, a = 0, b = 1) => Math.min(b, Math.max(a, x));
 const ease = x => { x = clamp(x); return x * x * (3 - 2 * x); };
 const hash = (a, b = 0, c = 0) => { const s = Math.sin(a * 127.1 + b * 311.7 + c * 74.7) * 43758.5453; return s - Math.floor(s); };
@@ -169,7 +166,7 @@ const resize = () => {
   const d = devicePixelRatio || 1, rect = canvas.getBoundingClientRect();
   const w = Math.round(rect.width * d), h = Math.round(rect.height * d);
   if (w && h && (canvas.width !== w || canvas.height !== h)) { canvas.width = w; canvas.height = h; }
-  if (still) draw(INTRO.length);
+  draw(still ? INTRO.length : now());   // paint at once, so a tile is never left blank
 };
 new ResizeObserver(resize).observe(canvas);
 resize();
@@ -200,7 +197,7 @@ new IntersectionObserver((entries) => {
     if (e.isIntersecting && !seen) { seen = true; restart(); }
     else if (!e.isIntersecting) seen = false;
   }
-}, { threshold: 0.35 }).observe(canvas);
+}, { threshold: 0.01 }).observe(canvas);
 addEventListener('pageshow', (e) => { if (e.persisted) restart(); });
 
 const replay = document.getElementById('ir-replay');
