@@ -59,17 +59,19 @@ body.detail { --rule: rgba(255, 255, 255, 0.12); --tile-bg: #17181b; }
 .art-more figure { flex: var(--ar) 1 calc(var(--ar) * 330px); max-width: min(100%, calc(var(--ar) * 560px)); }
 
 .pager {
-  display: grid;
-  grid-template-columns: 1fr auto 1fr;
-  gap: 20px;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px 26px;
   margin: 88px 0 0;
   padding-top: 22px;
   border-top: 1px solid var(--rule);
   font-size: 0.95rem;
 }
 .pager a { color: var(--text-muted); text-decoration: none; }
+.pager a::before { content: "[ "; color: var(--rule-strong, var(--text-muted)); opacity: 0.6; }
+.pager a::after  { content: " ]"; color: var(--rule-strong, var(--text-muted)); opacity: 0.6; }
 .pager a:hover { color: var(--accent); }
-.pager a:last-child { text-align: right; }
 
 @media (max-width: 640px) {
   .detail-page { padding: 32px 18px 18px; }

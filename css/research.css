@@ -286,9 +286,9 @@ body.research {
 .work-thumb { display: block; aspect-ratio: 16 / 10; overflow: hidden; border: 1px solid var(--rule); border-radius: 4px; background: var(--tile-bg); transition: opacity 0.2s ease; }
 .work-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 #lacy .work-thumb img { object-position: left; }   /* keep the tour panel text whole */
-#sketching-gap .work-thumb { aspect-ratio: 5 / 4; }   /* two charts, stacked */
+#sketching-gap .work-thumb { aspect-ratio: 20 / 21; background: none; }   /* two charts, stacked */
 /* Line drawings on the page's own background, one version per theme */
-#sketch-review .work-thumb, #sgi .work-thumb, #htgaa .work-thumb { background: none; }
+#sketch-review .work-thumb, #sgi .work-thumb { background: none; }
 .on-light, :root[data-theme="light"] .on-dark { display: none !important; }
 :root[data-theme="light"] .on-light { display: block !important; }
 .work-thumb--fig { background: #fff; }
