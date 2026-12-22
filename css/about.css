@@ -422,7 +422,7 @@ a.contact-row:hover { color: var(--accent-violet); }
   margin-top: 3.5rem;
 }
 .home-pubs .about-title { margin-bottom: 0; }
-.home-pubs .pub { display: block; padding: 26px 0; }
+.home-pubs .pub { padding: 26px 0; }
 .home-pubs .pub-title { font-size: 1.15rem; margin-bottom: 8px; }
 .home-pubs .pub-title a { transition: color 0.15s ease; }
 .home-pubs .pub-title a:hover { color: var(--accent-violet); }
@@ -430,13 +430,17 @@ a.contact-row:hover { color: var(--accent-violet); }
 .home-pubs .pub-links { margin-top: 8px; font-size: 0.9rem; }
 .home-pubs .pub-line { margin: 10px 0 0; font-size: 0.98rem; line-height: 1.65; }
 
-/* Teaser figures: black-on-white art blended into the page, so no box shows */
-.pub-teaser { display: block; margin-top: 20px; }
+/* Small teaser on the left, text on the right */
+.home-pubs .pub { display: grid; grid-template-columns: 160px 1fr; gap: 24px; }
+.pub-teaser { display: block; margin-top: 4px; }
 .pub-teaser img {
   display: block;
   width: 100%;
-  height: auto;
-  filter: invert(1) hue-rotate(180deg);
-  mix-blend-mode: screen;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  object-position: left;
+  border: 1px solid var(--rule);
 }
-:root[data-theme="light"] .pub-teaser img { filter: none; mix-blend-mode: multiply; }
+@media (max-width: 560px) {
+  .home-pubs .pub { grid-template-columns: 96px 1fr; gap: 16px; }
+}
