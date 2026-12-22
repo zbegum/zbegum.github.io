@@ -239,11 +239,18 @@ body.research {
 .index { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 72px; padding-bottom: 40px; }
 
 .index-menu { position: sticky; top: 100px; align-self: start; }
-.index-menu ul { list-style: none; margin: 0 0 32px; padding: 0; }
-.index-menu li { margin: 0; border-bottom: 1px solid var(--rule); }
-.index-menu li:first-child a { padding-top: 0; }
-.index-menu a { display: block; padding: 9px 0; font-size: 0.97rem; line-height: 1.35; color: var(--text-muted); text-decoration: none; transition: color 0.15s ease; }
+/* Timeline: one line, a dot per project, the year above each group */
+.index-menu { --dot: 9px; }
+.index-menu::before { content: ""; position: absolute; top: 10px; bottom: 16px; left: 4px; width: 1px; background: var(--text-muted); opacity: 0.45; }
+.index-when { margin: 0 0 6px; padding-left: 28px; font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.78rem; line-height: 20px; color: var(--text-muted); }
+.index-menu ul { list-style: none; margin: 0 0 26px; padding: 0; }
+.index-menu ul:last-child { margin-bottom: 0; }
+.index-menu li { margin: 0; }
+.index-menu a { position: relative; display: block; padding: 8px 0 8px 28px; font-size: 0.97rem; line-height: 1.35; color: var(--text-muted); text-decoration: none; transition: color 0.15s ease; }
+.index-menu a::before { content: ""; position: absolute; left: 0; top: calc(8px + 0.675em - var(--dot) / 2); width: var(--dot); height: var(--dot); box-sizing: border-box; border: 1px solid var(--text-muted); border-radius: 50%; background: var(--bg); transition: background 0.15s ease, border-color 0.15s ease; }
 .index-menu a:hover, .index-menu a[aria-current] { color: var(--text); }
+.index-menu a:hover::before { border-color: var(--accent-violet); }
+.index-menu a[aria-current]::before { background: var(--accent-violet); border-color: var(--accent-violet); }
 .index-menu a[aria-current] span:first-child { font-weight: 600; }
 .index-menu a:focus-visible { outline: 2px solid var(--accent-violet); outline-offset: 2px; }
 
@@ -277,9 +284,10 @@ a.work-thumb:hover { opacity: 0.88; }
 
 @media (max-width: 860px) {
   .index { display: block; }
-  .index-menu { position: static; margin-bottom: 48px; }
+  .index-menu { position: relative; top: auto; margin-bottom: 48px; }
   .index-menu a[aria-current] { color: var(--text-muted); }
   .index-menu a[aria-current] span:first-child { font-weight: inherit; }
+  .index-menu a[aria-current]::before { background: var(--bg); border-color: var(--text-muted); }
   .entries { gap: 56px; }
   .entry-row { display: block; }
   .entry-links { flex-flow: row wrap; gap: 4px 20px; margin-top: 4px; }
