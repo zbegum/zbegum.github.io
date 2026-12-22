@@ -10,7 +10,7 @@
     rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css?v=10" />
   <link rel="stylesheet" href="../css/research.css?v=12" />
-  <link rel="stylesheet" href="../css/detail.css?v=1" />
+  <link rel="stylesheet" href="../css/detail.css?v=4" />
   <link rel="stylesheet" href="../css/theme.css?v=18" />
   <script>(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}})()</script>
   <script src="../js/page-transitions.js?v=1"></script>
@@ -31,19 +31,20 @@
   </nav>
 
   <main class="detail-page art-page">
-      <figure class="art-hero" style="--ar: 0.7060">
-        <img src="../assets/arts/web/pom-dance_experiment.jpg" width="1412" height="2000" alt="Dance">
-      </figure>
-    <header class="detail-head">
-      <h1>Dance</h1>
-      <p class="pub-venue">Collage × GenAI · 2025</p>
-      <p class="art-desc">Originally created as a handmade collage in 2020, Dance was later reimagined through Photoshop and generative AI experimentation. Combining analog with digital, the piece explores rhythm, repetition, and the tension between control and emergence — a choreography where human composition and machine generation move in unison.</p>
-    </header>
-    <div class="art-more">
-      <figure style="--ar: 0.7061">
-        <img src="../assets/arts/pom/dance.jpg" width="2614" height="3702" alt="Dance, image 2" loading="lazy">
-        <figcaption>The handmade collage</figcaption>
-      </figure>
+    <div class="duet">
+      <header class="detail-head">
+        <h1>Dance</h1>
+        <p class="pub-venue">Collage × GenAI · 2025</p>
+        <p class="art-desc">Originally created as a handmade collage in 2020, Dance was later reimagined through Photoshop and generative AI experimentation. Combining analog with digital, the piece explores rhythm, repetition, and the tension between control and emergence — a choreography where human composition and machine generation move in unison.</p>
+        <p class="art-hint">Drag across the image to move between the two.</p>
+      </header>
+      <div class="compare" style="--ar: 0.7060">
+        <img src="../assets/arts/web/pom-dance_experiment.jpg" width="1412" height="2000" alt="Dance, the GenAI version: the dancers surrounded by pomegranate seeds." draggable="false">
+        <img class="compare-top" src="../assets/arts/pom/dance.jpg" width="1412" height="2000" alt="Dance, the handmade collage: a couple dancing under a piece of pomegranate." draggable="false">
+        <span class="compare-line" aria-hidden="true"></span>
+        <input type="range" min="0" max="100" value="50" aria-label="How much of the handmade collage to show">
+      </div>
+      <p class="compare-key"><span>Handmade, 2020</span><span>GenAI, 2025</span></p>
     </div>
     <nav class="pager" aria-label="More arts">
       <a href="musee-dorsay.html">← Musée d’Orsay</a>
@@ -54,6 +55,22 @@
       © ZBK &nbsp;•&nbsp; Last updated December 2026
     </footer>
   </main>
+  <script>
+    // Drag anywhere on the image, or use the arrow keys, to compare the two versions
+    (function () {
+      const box = document.querySelector('.compare'), range = box.querySelector('input');
+      const show = () => box.style.setProperty('--pos', range.value + '%');
+      const move = e => {
+        const r = box.getBoundingClientRect();
+        range.value = (e.clientX - r.left) / r.width * 100;
+        show();
+      };
+      box.addEventListener('pointerdown', e => { box.setPointerCapture(e.pointerId); move(e); });
+      box.addEventListener('pointermove', e => { if (box.hasPointerCapture(e.pointerId)) move(e); });
+      range.addEventListener('input', show);
+      show();
+    })();
+  </script>
   <script src="../js/theme.js?v=4"></script>
 </body>
 
