@@ -236,17 +236,16 @@ body.research {
    PROJECTS — contents on the left, projects down the right
    ==================================== */
 .research-page:has(.index) { max-width: 1240px; }
-.index { display: grid; grid-template-columns: 250px minmax(0, 1fr); gap: 72px; padding-bottom: 40px; }
+.index { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: 72px; padding-bottom: 40px; }
 
 .index-menu { position: sticky; top: 100px; align-self: start; }
-.index-menu h2 { margin: 0 0 10px; font-family: "IBM Plex Mono", ui-monospace, monospace; font-weight: 400; font-size: 0.78rem; color: var(--text-muted); }
 .index-menu ul { list-style: none; margin: 0 0 32px; padding: 0; }
-.index-menu li { margin: 0; border-top: 1px solid var(--rule); }
-.index-menu a { display: flex; justify-content: space-between; align-items: baseline; gap: 12px; padding: 9px 0; font-size: 0.97rem; line-height: 1.35; color: var(--text-muted); text-decoration: none; transition: color 0.15s ease; }
+.index-menu li { margin: 0; border-bottom: 1px solid var(--rule); }
+.index-menu li:first-child a { padding-top: 0; }
+.index-menu a { display: block; padding: 9px 0; font-size: 0.97rem; line-height: 1.35; color: var(--text-muted); text-decoration: none; transition: color 0.15s ease; }
 .index-menu a:hover, .index-menu a[aria-current] { color: var(--text); }
 .index-menu a[aria-current] span:first-child { font-weight: 600; }
 .index-menu a:focus-visible { outline: 2px solid var(--accent-violet); outline-offset: 2px; }
-.index-year { flex: none; font-family: "IBM Plex Mono", ui-monospace, monospace; font-size: 0.74rem; }
 
 .entries { display: grid; gap: 104px; min-width: 0; }
 .entry { min-width: 0; scroll-margin-top: 100px; }
