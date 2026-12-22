@@ -116,4 +116,4 @@ body.arts .work-ir canvas {
   display: block;
   background: #17181a;
 }
-:root[data-theme="light"] body.arts .work-ir canvas { background: #f2f2f0; }
+:root[data-theme="light"] body.arts .work-ir canvas { background: #17181a; }  /* the work keeps its own dark ground */

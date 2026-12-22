@@ -327,4 +327,6 @@ body:has(.editorial) { overflow-x: clip; }
   aspect-ratio: 16 / 9;
 }
 .ir-stage canvas { display: block; width: 100%; height: 100%; cursor: pointer; }
+/* In light mode the piece keeps its own dark ground instead of inverting */
+:root[data-theme="light"] .ir-stage canvas { background: #17181a; border-radius: 2px; }
 .art-hint .bracket + .bracket { margin-left: 18px; }

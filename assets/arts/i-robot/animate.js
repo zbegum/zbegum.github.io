@@ -16,11 +16,11 @@ const FOLLOW = { x: 6, y: 4.5, lag: .18 };
 const SIZE = 430;             // smaller number = bigger title in the page block
 let WHITE = '#ffffff', BG = TYPE.bg;   // taken from the page, so the piece sits on its own background
 function colors() {
-  const s = getComputedStyle(document.documentElement);
-  WHITE = s.getPropertyValue('--text').trim() || '#ffffff';
-  const own = getComputedStyle(canvas).backgroundColor;   // a tile may set its own panel colour
+  // The artwork itself never changes: white type on a dark ground, in either theme.
+  WHITE = '#ffffff';
+  const own = getComputedStyle(canvas).backgroundColor;   // the panel the canvas is painted on
   const clear = !own || own === 'transparent' || /rgba\(0, 0, 0, 0\)/.test(own);
-  BG = clear ? (s.getPropertyValue('--bg').trim() || TYPE.bg) : own;
+  BG = clear ? (getComputedStyle(document.documentElement).getPropertyValue('--bg').trim() || TYPE.bg) : own;
 }
 const ORDER = ['I', 'comma', 'R', 'O1', 'B', 'O2', 'T'];
 
