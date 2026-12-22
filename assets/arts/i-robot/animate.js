@@ -18,7 +18,9 @@ let WHITE = '#ffffff', BG = TYPE.bg;   // taken from the page, so the piece sits
 function colors() {
   const s = getComputedStyle(document.documentElement);
   WHITE = s.getPropertyValue('--text').trim() || '#ffffff';
-  BG = s.getPropertyValue('--bg').trim() || TYPE.bg;
+  const own = getComputedStyle(canvas).backgroundColor;   // a tile may set its own panel colour
+  const clear = !own || own === 'transparent' || /rgba\(0, 0, 0, 0\)/.test(own);
+  BG = clear ? (s.getPropertyValue('--bg').trim() || TYPE.bg) : own;
 }
 const ORDER = ['I', 'comma', 'R', 'O1', 'B', 'O2', 'T'];
 
@@ -152,6 +154,7 @@ function draw(t) {
 const still = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let start = performance.now();
 const now = () => (performance.now() - start) / 1000;
+const restart = () => { start = performance.now(); extra = []; for (const e of Object.values(look)) e.x = e.y = 0; };
 
 colors();
 new MutationObserver(colors).observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
@@ -182,3 +185,17 @@ addEventListener('blur', () => { cursor = null; });
 
 if (!still) loop();
 canvas.onclick = () => { if (!still && now() > INTRO.length) extra.push(now()); };
+
+// The title assembles itself the first time the piece is actually on screen,
+// and again when the page is returned to, so the opening is never missed.
+let seen = false;
+new IntersectionObserver((entries) => {
+  for (const e of entries) {
+    if (e.isIntersecting && !seen) { seen = true; restart(); }
+    else if (!e.isIntersecting) seen = false;
+  }
+}, { threshold: 0.35 }).observe(canvas);
+addEventListener('pageshow', (e) => { if (e.persisted) restart(); });
+
+const replay = document.getElementById('ir-replay');
+if (replay) replay.onclick = (e) => { e.preventDefault(); restart(); };

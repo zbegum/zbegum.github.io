@@ -335,7 +335,7 @@ a.work-thumb:hover { opacity: 0.88; }
 .community-coda a:first-child { flex: 0 0 auto; width: 300px; max-width: 100%; }
 .community-coda img { display: block; width: 100%; height: auto; border-radius: 3px; }
 .community-coda figcaption {
-  max-width: 360px;
+  max-width: 580px;
   font-size: 0.86rem;
   line-height: 1.7;
   text-align: center;
