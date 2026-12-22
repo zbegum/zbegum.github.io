@@ -325,13 +325,23 @@ a.work-thumb:hover { opacity: 0.88; }
 .community .pub-venue { font-family: "Karla", sans-serif; font-size: 0.9rem; color: var(--text-muted); }
 
 /* Community: a painted detail closes the page */
-.community-coda { margin: 64px 0 0; max-width: 300px; }
+.community-coda {
+  margin: 72px auto 0;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 26px;
+}
+.community-coda a:first-child { flex: 0 0 300px; max-width: 300px; }
 .community-coda img { display: block; width: 100%; height: auto; border-radius: 3px; }
 .community-coda figcaption {
-  margin-top: 12px;
+  flex: 0 1 300px;
   font-size: 0.88rem;
-  line-height: 1.6;
+  line-height: 1.7;
   color: var(--text-muted);
-  max-width: 560px;
+}
+@media (max-width: 640px) {
+  .community-coda { flex-direction: column; align-items: flex-start; gap: 14px; }
+  .community-coda a:first-child { flex: 0 0 auto; }
 }
 .community-coda figcaption a { color: inherit; text-underline-offset: 3px; }
