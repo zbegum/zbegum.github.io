@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Narrative Tension Field | Z. Begum Kara</title>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Space+Grotesk:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&family=Karla:wght@400;600&display=swap"
+    rel="stylesheet">
+  <link rel="stylesheet" href="../css/style.css?v=10" />
+  <link rel="stylesheet" href="../css/research.css?v=12" />
+  <link rel="stylesheet" href="../css/detail.css?v=1" />
+  <link rel="stylesheet" href="../css/theme.css?v=18" />
+  <script>(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}})()</script>
+  <script src="../js/page-transitions.js?v=1"></script>
+</head>
+
+<body class="detail">
+  <nav class="navbar">
+    <ul>
+      <li><a href="../index.html">ABOUT</a></li>
+      <li><span class="nav-br nav-br--l" aria-hidden="true">[</span><span class="nav-br nav-br--r" aria-hidden="true">]</span><a class="active" href="../research.html">PROJECTS</a></li>
+      <li><a href="../arts.html">ARTS</a></li>
+      <li><a href="../community.html">COMMUNITY</a></li>
+    </ul>
+    <button class="theme-toggle" id="theme-toggle" type="button" aria-label="Switch to light mode">
+      <svg class="icon-sun" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"/></svg>
+      <svg class="icon-moon" viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20 14.5A8 8 0 0 1 9.5 4a8 8 0 1 0 10.5 10.5z"/></svg>
+    </button>
+  </nav>
+
+  <main class="detail-page pub--emerald">
+    <header class="detail-head">
+      <p class="proj-kind">Geometry + language</p>
+      <h1>Narrative Tension Field: Reading a Book as Geometry</h1>
+      <p class="detail-pitch">A novel as a route through its own meaning space, drawn on a surface of its emotional tone.</p>
+      <p class="pub-venue">MIT Summer Geometry Initiative, 2026 · <a href="https://sgi.mit.edu/sgi-fellows/sgi-2026-fellows/" target="_blank" rel="noopener">SGI Fellow</a></p>
+      <div class="pub-links">
+            <a href="https://github.com/zbegum/neurrative" target="_blank" rel="noopener">Code</a>
+          <a href="https://drive.google.com/drive/folders/1e7Bp79dD-s7VlD2bO09AVZsq2iGEcIuq?usp=sharing" target="_blank" rel="noopener">Figures</a>
+          <a href="https://summergeometry.org/sgi2026/following-a-story/" target="_blank" rel="noopener">Blog</a>
+      </div>
+    </header>
+    <article class="detail-body">
+      <figure class="wide" style="--ar: 1.6000">
+        <img src="../assets/projects/sgi/mood-surface.png" width="800" height="500" alt="A 3-D mood surface built from the paragraphs of Alice in Wonderland, colored by emotion.">
+      </figure>
+      <h2>The idea</h2>
+      <p>One of my projects at MIT SGI. This project, mentored by <a href="https://congyue-deng.github.io/" target="_blank" rel="noopener">Congyue Deng</a>, explores how the semantic structure of a story can be turned into readable geometric visualizations. The approach treats a novel as a route through its own meaning space, placed on a surface that captures its emotional tone. The goal is to show how a story’s ideas, mood and reading order change together, using geometry processing to make narrative structure easier to see.</p>
+      <h2>From paragraphs to a path</h2>
+      <p>The running example is <em>Alice’s Adventures in Wonderland</em>: 789 paragraphs, each a 1024-dimensional embedding, projected onto a plane. Joining every paragraph in reading order gives a tangle. Averaging over windows of 40 paragraphs and fitting a spline shows the larger movement: the narrative arc.</p>
+      <div class="fig-grid paper">
+      <figure style="--ar: 1.1556">
+        <img src="../assets/projects/sgi/paragraphs.jpg" width="936" height="810" alt="A dense tangle of lines joining every paragraph of Alice in reading order." loading="lazy">
+        <figcaption>Every paragraph, in reading order.</figcaption>
+      </figure>
+      <figure style="--ar: 1.6864">
+        <img src="../assets/projects/sgi/arc.jpg" width="1054" height="625" alt="A smooth curve through the windowed paragraph positions." loading="lazy">
+        <figcaption>The fitted narrative arc.</figcaption>
+      </figure>
+      </div>
+      <h2>Mood as height</h2>
+      <p>Each paragraph also has scores for six emotions, ordered from heavier to lighter: sadness, danger, confusion, curiosity, wonder, humor. Smoothing them over the plane gives a landscape. The story’s windows are placed on it and joined by geodesics, the shortest paths that stay on the surface.</p>
+      <div class="fig-grid paper">
+      <figure style="--ar: 1.0698">
+        <img src="../assets/projects/sgi/mood_surface.jpg" width="965" height="902" alt="The mood surface, with height running from sadness to humor." loading="lazy">
+        <figcaption>The mood surface.</figcaption>
+      </figure>
+      <figure style="--ar: 1.1024">
+        <img src="../assets/projects/sgi/route_closeup.jpg" width="1130" height="1025" alt="The story route drawn across the mood surface with contour lines." loading="lazy">
+        <figcaption>The story’s route across it.</figcaption>
+      </figure>
+      </div>
+      <h2>Credits</h2>
+      <p>With Loiruck Godwin Kambainei, mentored by Congyue Deng, at the MIT Summer Geometry Initiative 2026. The <a href="https://summergeometry.org/sgi2026/following-a-story/" target="_blank" rel="noopener">blog post</a> has the full method.</p>
+    </article>
+    <nav class="pager" aria-label="More projects">
+      <a href="sketch-review.html">← How Humans Really Sketch</a>
+      <a href="../research.html">All projects</a>
+      <a href="message-in-the-codons.html">Message in the Codons →</a>
+    </nav>
+    <footer>
+      © ZBK &nbsp;•&nbsp; Last updated December 2026
+    </footer>
+  </main>
+  <script src="../js/theme.js?v=4"></script>
+</body>
+
+</html>

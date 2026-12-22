@@ -428,3 +428,15 @@ a.contact-row:hover { color: var(--accent-violet); }
 .home-pubs .pub-title a:hover { color: var(--accent-violet); }
 .home-pubs .pub-authors { margin-bottom: 4px; }
 .home-pubs .pub-links { margin-top: 8px; font-size: 0.9rem; }
+.home-pubs .pub-line { margin: 10px 0 0; font-size: 0.98rem; line-height: 1.65; }
+
+/* Teaser figures: black-on-white art blended into the page, so no box shows */
+.pub-teaser { display: block; margin-top: 20px; }
+.pub-teaser img {
+  display: block;
+  width: 100%;
+  height: auto;
+  filter: invert(1) hue-rotate(180deg);
+  mix-blend-mode: screen;
+}
+:root[data-theme="light"] .pub-teaser img { filter: none; mix-blend-mode: multiply; }
