@@ -411,3 +411,32 @@ a.contact-row:hover { color: var(--accent-violet); }
 
 :root { --about-rule: rgba(255, 255, 255, 0.12); }
 :root[data-theme="light"] { --about-rule: rgba(0, 0, 0, 0.12); }
+
+
+/* =========================
+   PUBLICATIONS (home page)
+   Entry styles come from research.css; this is a compact variant.
+   ========================= */
+.home-pubs {
+  --rule: var(--about-rule);
+  --tile-bg: #17181b;
+  margin-top: 3.5rem;
+}
+:root[data-theme="light"] .home-pubs { --tile-bg: #f2f2f0; }
+
+.home-pubs .about-title { margin-bottom: 0; }
+.home-pubs .pub {
+  grid-template-columns: 180px 1fr;
+  gap: 30px;
+  padding: 30px 0 30px 5px;   /* 5px leaves room for the thumbnail shadow */
+}
+.home-pubs .pub-title { font-size: 1.1rem; margin-bottom: 8px; }
+.home-pubs .pub-title a { transition: color 0.15s ease; }
+.home-pubs .pub-title a:hover { color: var(--accent-violet); }
+.home-pubs .pub-authors { font-size: 0.92rem; margin-bottom: 4px; }
+.home-pubs .pub-links { margin-top: 8px; font-size: 0.9rem; }
+
+@media (max-width: 700px) {
+  .home-pubs .pub { grid-template-columns: 1fr; gap: 18px; }
+  .home-pubs .pub-thumb { max-width: 300px; }
+}

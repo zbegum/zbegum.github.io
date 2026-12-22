@@ -225,3 +225,7 @@ body.research {
 .pub-venue a { color: inherit; text-underline-offset: 3px; }
 
 .pub-desc a { color: inherit; text-underline-offset: 3px; }
+
+
+/* Keep entry titles clear of the sticky navbar when linked to (#lacy, …) */
+.pub { scroll-margin-top: 64px; }
