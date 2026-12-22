@@ -289,6 +289,8 @@ body.research {
 #sketching-gap .work-thumb { aspect-ratio: 25 / 24; background: none; }   /* the paper figure */
 /* Line drawings on the page's own background, one version per theme */
 #sketch-review .work-thumb, #sgi .work-thumb { background: none; }
+/* The plasmid is a small diagram: a narrower tile, kept to the left */
+#htgaa .work-thumb { max-width: 430px; aspect-ratio: 4 / 3; }
 .on-light, :root[data-theme="light"] .on-dark { display: none !important; }
 :root[data-theme="light"] .on-light { display: block !important; }
 .work-thumb--fig { background: #fff; }
