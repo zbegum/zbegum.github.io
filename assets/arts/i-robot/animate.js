@@ -15,9 +15,12 @@ const BLINK = { close: .13, hold: .09, open: .24, slit: 1.5 };   // slit = what 
 const FOLLOW = { x: 6, y: 4.5, lag: .18 };
 const SIZE = 430;             // smaller number = bigger title in the page block
 let WHITE = '#ffffff', BG = TYPE.bg;   // taken from the page, so the piece sits on its own background
+// data-follow (the artwork's own page) takes the site's colours; the Arts wall keeps the work as it is.
+const FOLLOW_THEME = canvas.hasAttribute('data-follow');
 function colors() {
-  // The artwork itself never changes: white type on a dark ground, in either theme.
-  WHITE = '#ffffff';
+  WHITE = FOLLOW_THEME
+    ? (getComputedStyle(document.documentElement).getPropertyValue('--text').trim() || '#ffffff')
+    : '#ffffff';
   const own = getComputedStyle(canvas).backgroundColor;   // the panel the canvas is painted on
   const clear = !own || own === 'transparent' || /rgba\(0, 0, 0, 0\)/.test(own);
   BG = clear ? (getComputedStyle(document.documentElement).getPropertyValue('--bg').trim() || TYPE.bg) : own;
