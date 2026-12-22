@@ -3,7 +3,10 @@
 (function () {
   const box = document.querySelector('.compare');
   const range = box.querySelector('input');
-  const show = () => box.style.setProperty('--pos', range.value + '%');
+  const show = () => {
+    box.style.setProperty('--pos', range.value + '%');
+    box.dataset.side = range.value >= 50 ? 'l' : 'r';   // names the half you are mostly seeing
+  };
   const move = e => {
     const r = box.getBoundingClientRect();
     range.value = (e.clientX - r.left) / r.width * 100;
