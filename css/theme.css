@@ -83,6 +83,9 @@ html.theme-vt .nav-br { view-transition-name: none; }
   animation-timing-function: cubic-bezier(0.34, 1.4, 0.5, 1);
 }
 ::view-transition-group(nav-br-r) { animation-delay: 0.04s; }
+/* Same tab (e.g. Projects → a project page): brackets stay where they are */
+html:active-view-transition-type(nav-still)::view-transition-group(nav-br-l),
+html:active-view-transition-type(nav-still)::view-transition-group(nav-br-r) { animation: none; }
 
 /* Default (no direction known): fade and lift */
 ::view-transition-old(root) { animation: page-fade-out 0.22s ease-in both; }
