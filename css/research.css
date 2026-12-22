@@ -18,6 +18,7 @@ body.research {
 .pub--orange  { --pub-accent: #fb923c; }
 .pub--emerald { --pub-accent: #34d399; }
 .pub--pink    { --pub-accent: #f472b6; }
+.pub--violet  { --pub-accent: #b48cff; }
 .pub { --pub-accent-soft: color-mix(in srgb, var(--pub-accent) 10%, transparent); }
 
 .research-page {

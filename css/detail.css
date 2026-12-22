@@ -188,3 +188,17 @@ body:has(.editorial) { overflow-x: clip; }
   .ed-small { grid-column: 6 / -1; }
   .ed-close { grid-column: 3 / 11; }
 }
+
+/* —— Not Quite a Friend: slide viewer beside a profile grid —— */
+.feed { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 32px; align-items: start; margin: 40px 0 56px; }
+.feed-view img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; border: 1px solid var(--rule); touch-action: pan-y; }
+.feed-bar { display: flex; align-items: center; justify-content: space-between; margin-top: 10px; font-size: 0.9rem; color: var(--text-muted); }
+.feed-bar button { width: 44px; height: 44px; border: 1px solid var(--rule); border-radius: 50%; background: none; color: var(--text); font-size: 1.1rem; cursor: pointer; }
+.feed-bar button:hover { border-color: var(--pub-accent); color: var(--pub-accent); }
+.feed-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }
+.feed-grid button { padding: 0; border: 0; background: none; cursor: pointer; opacity: 0.6; transition: opacity 0.2s ease; }
+.feed-grid button:hover, .feed-grid button[aria-pressed="true"] { opacity: 1; }
+.feed-grid button[aria-pressed="true"] { outline: 2px solid var(--pub-accent); outline-offset: 1px; }
+.feed-grid img { display: block; width: 100%; height: auto; }
+.feed button:focus-visible { outline: 3px solid var(--text); outline-offset: 2px; }
+@media (max-width: 760px) { .feed { grid-template-columns: 1fr; gap: 16px; } }
