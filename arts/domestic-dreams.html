@@ -10,7 +10,7 @@
     rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css?v=10" />
   <link rel="stylesheet" href="../css/research.css?v=15" />
-  <link rel="stylesheet" href="../css/detail.css?v=10" />
+  <link rel="stylesheet" href="../css/detail.css?v=11" />
   <link rel="stylesheet" href="../css/theme.css?v=18" />
   <script>(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}})()</script>
   <script src="../js/page-transitions.js?v=1"></script>
@@ -30,18 +30,20 @@
     </button>
   </nav>
 
-  <main class="detail-page case art-case">
-    <header class="case-head">
-      <div>
+  <main class="detail-page art-page">
+    <div class="duet">
+      <header class="detail-head">
         <h1>Domestic Dreams</h1>
-        <p>The piece began as a handmade collage in 2020 and evolved through generative AI experiments.</p>
-      </div>
-      <dl class="facts">
-        <div><dt>Medium</dt><dd>Collage × GenAI</dd></div>
-        <div><dt>Year</dt><dd>2025</dd></div>
-      </dl>
-    </header>
-    <div class="stage">
+        <p class="pub-venue">Collage × GenAI · 2025</p>
+        <p class="art-desc">The piece began as a handmade collage in 2020 and evolved through generative AI experiments.</p>
+        <p class="art-hint">Pick a GenAI edit, then drag across the image to compare it with the original.</p>
+        <div class="edit-picks">
+          <button type="button" data-edit aria-pressed="true" aria-label="Show GenAI edit 1"><img src="../assets/arts/dream/dream1.jpg" width="1654" height="2338" alt=""></button>
+          <button type="button" data-edit aria-pressed="false" aria-label="Show GenAI edit 2"><img src="../assets/arts/dream/dream2.jpg" width="1654" height="2338" alt=""></button>
+          <button type="button" data-edit aria-pressed="false" aria-label="Show GenAI edit 3"><img src="../assets/arts/dream/dream3.jpg" width="1654" height="2338" alt=""></button>
+          <button type="button" data-edit aria-pressed="false" aria-label="Show GenAI edit 4"><img src="../assets/arts/dream/dream4.jpg" width="1654" height="2338" alt=""></button>
+        </div>
+      </header>
       <div class="compare" style="--ar: 0.7615">
         <img class="compare-edit is-on" src="../assets/arts/dream/dream1.jpg" width="1654" height="2338" alt="Domestic Dreams, GenAI edit 1" draggable="false">
         <img class="compare-edit" src="../assets/arts/dream/dream2.jpg" width="1654" height="2338" alt="Domestic Dreams, GenAI edit 2" draggable="false">
@@ -52,15 +54,6 @@
         <input type="range" min="0" max="100" value="50" aria-label="How much of the original collage to show">
       </div>
       <p class="compare-key"><span>Handmade, 2020</span><span>GenAI edit</span></p>
-    </div>
-    <div class="stage-side">
-      <p class="art-hint">Pick a GenAI edit, then drag across the image to compare it with the original.</p>
-        <div class="edit-picks">
-          <button type="button" data-edit aria-pressed="true" aria-label="Show GenAI edit 1"><img src="../assets/arts/dream/dream1.jpg" width="1654" height="2338" alt=""></button>
-          <button type="button" data-edit aria-pressed="false" aria-label="Show GenAI edit 2"><img src="../assets/arts/dream/dream2.jpg" width="1654" height="2338" alt=""></button>
-          <button type="button" data-edit aria-pressed="false" aria-label="Show GenAI edit 3"><img src="../assets/arts/dream/dream3.jpg" width="1654" height="2338" alt=""></button>
-          <button type="button" data-edit aria-pressed="false" aria-label="Show GenAI edit 4"><img src="../assets/arts/dream/dream4.jpg" width="1654" height="2338" alt=""></button>
-        </div>
     </div>
     <nav class="pager" aria-label="More arts">
       <a href="dance.html">← Dance</a>
