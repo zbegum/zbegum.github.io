@@ -138,7 +138,7 @@ body.detail { --rule: rgba(255, 255, 255, 0.12); --tile-bg: #17181b; }
 /* Which half is which, named on the image so dragging is never a guess */
 .compare-tag {
   position: absolute;
-  top: 12px;
+  bottom: 12px;
   z-index: 2;
   padding: 5px 9px;
   font-family: "IBM Plex Mono", ui-monospace, monospace;
