@@ -9,7 +9,7 @@
     href="https://fonts.googleapis.com/css2?family=Lora:wght@400;600&family=Space+Grotesk:wght@400;600;700&family=IBM+Plex+Mono:wght@400;500&family=Karla:wght@400;600&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css?v=10" />
-  <link rel="stylesheet" href="../css/research.css?v=23" />
+  <link rel="stylesheet" href="../css/research.css?v=24" />
   <link rel="stylesheet" href="../css/detail.css?v=11" />
   <link rel="stylesheet" href="../css/theme.css?v=19" />
   <script>(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}})()</script>
@@ -40,20 +40,37 @@
         <div><dt>Year</dt><dd>2026</dd></div>
         <div><dt>Course</dt><dd>MIT How to Grow (Almost) Anything, Committed Listener</dd></div>
         <div><dt>Type</dt><dd>Individual final project</dd></div>
-        <div><dt>Links</dt><dd><a href="../htgaa-cipher.html" target="_blank" rel="noopener">Tool ↗</a> <a href="https://pages.htgaa.org/2026a/zeynep-begum-kara/" target="_blank" rel="noopener">Coursework Profile ↗</a></dd></div>
+        <div><dt>Links</dt><dd><a href="../htgaa-cipher.html" target="_blank" rel="noopener">Tool ↗</a> <a href="../assets/projects/htgaa/slides.pdf" target="_blank" rel="noopener">Slides ↗</a> <a href="https://pages.htgaa.org/2026a/zeynep-begum-kara/projects/individual-final-project/index.html" target="_blank" rel="noopener">Report ↗</a></dd></div>
       </dl>
     </header>
     <article class="detail-body">
-      <figure class="wide paper" style="--ar: 1.6512">
-        <img src="../assets/projects/htgaa/mscarlet3-plasmid.png" width="1600" height="969" alt="Sequence map and annotated plasmid map of mScarlet3 in pET-28a(+), 5962 bp, with the message-encoding insert highlighted.">
-        <figcaption>mScarlet3 in pET-28a(+), with the message-carrying insert highlighted.</figcaption>
+      <figure class="wide paper" style="--ar: 4.3860">
+        <img src="../assets/projects/htgaa/protocol.jpg" width="2000" height="456" alt="Diagram: Alice encodes a message into DNA and keeps a key. Bacteria that do not glow are discarded; a glowing colony goes to Bob, who decodes the DNA with the key.">
+        <figcaption>The protocol: Alice encodes a message and shares the key. A glowing colony tells Bob the DNA arrived intact enough to decode.</figcaption>
       </figure>
       <h2>How it works</h2>
-      <p>The genetic code has 64 codons but only 20 amino acids, so many amino acids can be
-          written with several synonymous codons. This tool hides a message in those choices: the
-          text is Huffman-compressed into a bit stream, and each bit picks a codon while the protein
-          stays the same. The encoded mScarlet3 or sfGFP still works and glows, and the message can
-          be decoded back from the DNA.</p>
+      <p>The genetic code has 64 codons but only 20 amino acids, so many amino acids can be written with several synonymous codons. This tool hides a message in those choices: the text is Huffman-compressed into a bit stream, and the bits pick the codons while the protein stays the same.</p>
+      <p>The message is carried by a fluorescent protein, mScarlet3 or sfGFP. Each has room for roughly 65 to 80 characters. The design uses the glow as a first check: if a colony glows, the protein folded, and its DNA can be sequenced and decoded with the key.</p>
+      <figure class="wide paper" style="--ar: 1.5196">
+        <img src="../assets/projects/htgaa/codon-map.jpg" width="1550" height="1020" alt="Codon map in the tool: a grid of codons, with the ones carrying message bits shaded, and arginine at position 172 selected." loading="lazy">
+        <figcaption>The tool’s codon map. Shaded codons carry the message; here arginine 172 is written as CGA to store the bits 11.</figcaption>
+      </figure>
+      <h2>From message to DNA</h2>
+      <p>The test message, “Hello from HTGAA! We love growing almost anything”, takes 217 of the 332 bits available in mScarlet3. The tool rotates the bit stream until the sequence has no unwanted cutting sites or long repeats, so it can be ordered and cloned without manual edits.</p>
+      <figure class="wide paper" style="--ar: 1.6512">
+        <img src="../assets/projects/htgaa/mscarlet3-plasmid.png" width="1600" height="969" alt="Sequence map and annotated plasmid map of mScarlet3 in pET-28a(+), 5962 bp, with the message-encoding insert highlighted." loading="lazy">
+        <figcaption>mScarlet3 in pET-28a(+), with the message-carrying insert highlighted.</figcaption>
+      </figure>
+      <h2>Slides</h2>
+      <figure class="wide paper" style="--ar: 1.7778">
+        <img src="../assets/projects/htgaa/slide-1.jpg" width="1920" height="1080" alt="Slide 1: Secret Messaging with DNA Steganography. Motivation, related work, goal and the Alice and Bob protocol." loading="lazy">
+      </figure>
+      <figure class="wide paper" style="--ar: 1.7778">
+        <img src="../assets/projects/htgaa/slide-2.jpg" width="1920" height="1080" alt="Slide 2: Aim 1, communication design and wet lab. Encoding steps, the tool and the plasmid map." loading="lazy">
+      </figure>
+      <figure class="wide paper" style="--ar: 1.7778">
+        <img src="../assets/projects/htgaa/slide-3.jpg" width="1920" height="1080" alt="Slide 3: Aim 2, encoding optimization and tool improvements. Aim 3, Talking DNAs, a fluorescent language inspired by fireflies." loading="lazy">
+      </figure>
       <p><a class="cta" href="../htgaa-cipher.html" target="_blank" rel="noopener">Open the tool →</a></p>
     </article>
     <nav class="pager" aria-label="More projects">

@@ -273,6 +273,7 @@ body.research {
 .entry-links a:hover::before { transform: translateX(-2px); }
 .entry-links a:hover::after { transform: translateX(2px); }
 .entry-links span { margin: 0 5px; font-weight: 400; color: var(--text-muted); }
+.entry-meta a { color: inherit; text-underline-offset: 3px; }
 .entry-text .entry-meta { margin-bottom: 12px; font-size: 0.9rem; color: var(--text-muted); }
 .more { display: inline-block; margin-top: 14px; padding: 4px 0; font-family: "Space Grotesk", system-ui, sans-serif; font-weight: 600; font-size: 1rem; color: var(--accent-violet); text-decoration: none; }
 .more::before { content: "["; margin-right: 5px; }
