@@ -221,6 +221,12 @@ body:has(.editorial) { overflow-x: clip; }
 .feed { display: grid; grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr); gap: 32px; align-items: start; margin: 40px 0 56px; }
 .feed-view img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 5; border: 1px solid var(--rule); touch-action: pan-y; }
 .feed-bar { display: flex; align-items: center; justify-content: space-between; margin-top: 10px; font-size: 0.9rem; color: var(--text-muted); }
+.feed-dots { display: flex; gap: 8px; }
+.feed-dots i { width: 7px; height: 7px; border-radius: 50%; background: var(--text-muted); opacity: 0.35; transition: opacity 0.2s ease, background 0.2s ease; }
+.feed-dots i.on { background: var(--pub-accent); opacity: 1; }
+/* Slide position in words, for screen readers only */
+.feed-count { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.feed-bar { position: relative; }
 .feed-bar button { width: 44px; height: 44px; border: 1px solid var(--rule); border-radius: 50%; background: none; color: var(--text); font-size: 1.1rem; cursor: pointer; }
 .feed-bar button:hover { border-color: var(--pub-accent); color: var(--pub-accent); }
 .feed-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 6px; }

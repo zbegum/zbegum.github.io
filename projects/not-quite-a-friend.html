@@ -10,7 +10,7 @@
     rel="stylesheet">
   <link rel="stylesheet" href="../css/style.css?v=13" />
   <link rel="stylesheet" href="../css/research.css?v=48" />
-  <link rel="stylesheet" href="../css/detail.css?v=24" />
+  <link rel="stylesheet" href="../css/detail.css?v=25" />
   <link rel="stylesheet" href="../css/theme.css?v=22" />
   <script>(function(){try{if(localStorage.getItem('theme')==='light')document.documentElement.setAttribute('data-theme','light')}catch(e){}})()</script>
   <script src="../js/page-transitions.js?v=2"></script>
@@ -34,7 +34,7 @@
     <header class="case-head">
       <div>
         <h1>Not Quite a Friend: A Research Paper as an Instagram Series</h1>
-        <p>Nine illustrated posts that bring a CHI 2026 paper on AI companions to people who don’t read papers.</p>
+        <p>Translating a CHI 2026 paper on AI companions for people who use chatbots but don’t read HCI papers.</p>
       </div>
       <dl class="facts">
         <div><dt>Year</dt><dd>2026</dd></div>
@@ -49,6 +49,7 @@
         <img src="../assets/projects/not-quite-a-friend/1-1.jpg" width="900" height="1125" alt="What you call AI changes what people think it is, slide 1 of 5">
         <div class="feed-bar">
           <button type="button" class="feed-prev" aria-label="Previous slide">←</button>
+          <span class="feed-dots" aria-hidden="true"><i class="on"></i><i></i><i></i><i></i><i></i></span>
           <span class="feed-count" aria-live="polite">Post 1, slide 1 of 5</span>
           <button type="button" class="feed-next" aria-label="Next slide">→</button>
         </div>
@@ -65,14 +66,15 @@
           <button type="button" data-post="8" data-title="Making AI feel human does not automatically make it trustworthy" aria-pressed="false" aria-label="Show post 8: Making AI feel human does not automatically make it trustworthy"><img src="../assets/projects/not-quite-a-friend/thumb-8.jpg" width="400" height="500" alt=""></button>
           <button type="button" data-post="9" data-title="Sometimes “it’s just a machine” is useful" aria-pressed="false" aria-label="Show post 9: Sometimes “it’s just a machine” is useful"><img src="../assets/projects/not-quite-a-friend/thumb-9.jpg" width="400" height="500" alt=""></button>
         </div>
-        <p class="art-hint">Pick a post, then flip through its five slides.</p>
       </div>
     </div>
     <article class="detail-body">
-      <h2>The paper</h2>
-      <p>The series translates <a href="https://arxiv.org/abs/2510.18039" target="_blank" rel="noopener">“Presenting Large Language Models as Companions Affects What Mental Capacities People Attribute to Them”</a> by Allison Chen and colleagues (CHI 2026). It shows that calling an LLM a machine, a tool or a companion changes how people see it. I chose it because it gives research language to something many people already feel: a chatbot can seem almost like a friend, even when we know it is not one.</p>
+      <h2>The question</h2>
+      <p>What story are we being given about AI? In <a href="https://arxiv.org/abs/2510.18039" target="_blank" rel="noopener">“Presenting Large Language Models as Companions Affects What Mental Capacities People Attribute to Them”</a> (CHI 2026), Allison Chen and colleagues showed people short videos presenting LLMs as machines, tools or companions. Those who watched the companion version attributed more mental capacities to LLMs, such as having intentions or remembering things. I chose this paper because it gives research language to something many people may already feel: a chatbot can seem almost like a friend, even when we know it is not one.</p>
       <h2>The translation</h2>
-      <p>Each post takes one finding and stands on its own: a hook, an everyday example, a question, a result and a takeaway. The hard part was making a finding catchy without making it stronger than it is. So the posts don’t say that people believe AI has emotions, only that companion framing made it seem slightly more plausible.</p>
+      <p>The series is for everyday chatbot users, who may know these systems well without knowing the research about them. Each post is a small visual essay that has to make sense alone in a feed: a hook, an everyday example, a question, a result and a takeaway. The main tradeoff was between accuracy and accessibility. “Companion framing makes people think AI feels” would be catchier, but it would be misleading. The framing only made emotional capacities seem slightly more plausible.</p>
+      <h2>What I learned</h2>
+      <p>Science communication is not just about simplifying. It is about choosing, framing and taking responsibility for how a research argument travels into another medium. Visual choices are part of this: a dark background or a bold typeface can make the same finding feel stronger than it is. A series about framing is also a framing.</p>
       <p><a class="cta" href="https://www.instagram.com/notquiteafriend/" target="_blank" rel="noopener">See it on Instagram →</a></p>
     </article>
     <nav class="pager" aria-label="More projects">
@@ -89,6 +91,7 @@
     (function () {
       const view = document.querySelector('.feed-view'), img = view.querySelector('img');
       const posts = [...document.querySelectorAll('[data-post]')], count = document.querySelector('.feed-count');
+      const dots = [...document.querySelectorAll('.feed-dots i')];
       const src = (p, n) => `../assets/projects/not-quite-a-friend/${p + 1}-${n + 1}.jpg`;
       let post = 0, slide = 0, startX = null;
       const show = (p, n) => {
@@ -99,6 +102,7 @@
         img.src = src(p, n);
         img.alt = `${posts[p].dataset.title}, slide ${n + 1} of 5`;
         count.textContent = `Post ${p + 1}, slide ${n + 1} of 5`;
+        dots.forEach((d, i) => d.classList.toggle('on', i === n));
         posts.forEach((b, i) => b.setAttribute('aria-pressed', i === p));
         if (n < 4) new Image().src = src(p, n + 1);
       };
